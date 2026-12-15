@@ -1,0 +1,260 @@
+{
+  "title": "À encaisser",
+  "description": "Ce que vos clients vous doivent, du plus urgent au moins urgent.",
+  "pay": "Encaisser un paiement",
+  "summary": {
+    "label": "Synthèse du recouvrement",
+    "totalDue": "Total dû",
+    "overdue": "En retard",
+    "promisesToday": "Promesses pour aujourd’hui",
+    "brokenPromises_one": "{{count}} promesse non tenue ces 30 derniers jours",
+    "brokenPromises_other": "{{count}} promesses non tenues ces 30 derniers jours",
+    "aging": "Répartition par ancienneté",
+    "notDue": "Pas encore dû",
+    "buckets": {
+      "1-30": "1 à 30 jours de retard",
+      "31-60": "31 à 60 jours",
+      "61-90": "61 à 90 jours",
+      "90+": "Plus de 90 jours"
+    },
+    "legend": "{{label}} · {{amount}}",
+    "error": "Impossible de charger la synthèse."
+  },
+  "agenda": {
+    "title": "À faire aujourd’hui",
+    "empty": "Rien de prévu pour aujourd’hui.",
+    "error": "Impossible de charger les actions du jour.",
+    "kinds": {
+      "FOLLOW_UP": "Rappel prévu",
+      "PROMISE_DUE": "Paiement promis",
+      "PROMISE_BROKEN": "Promesse non tenue"
+    },
+    "late": "En retard",
+    "promise": "{{amount}} promis pour le {{date}}",
+    "followUp": "Prévu le {{date}}",
+    "open": "Ouvrir {{name}}"
+  },
+  "list": {
+    "title": "À relancer",
+    "caption": "Clients qui doivent de l’argent",
+    "tabs": {
+      "invoices": "En retard",
+      "overdue": "Clients en retard",
+      "all": "Tous les clients qui doivent",
+      "invoiceGroup": "Factures impayées",
+      "customerGroup": "Par client",
+      "upcoming": "À venir",
+      "unpaid": "Toutes"
+    },
+    "search": "Rechercher un client",
+    "searchPlaceholder": "Nom ou téléphone",
+    "aging": "Retard",
+    "agingAll": "Tous les retards",
+    "agingOptions": {
+      "1": "1 jour et plus",
+      "31": "Plus de 30 jours",
+      "61": "Plus de 60 jours",
+      "91": "Plus de 90 jours"
+    },
+    "salesRep": "Commercial",
+    "allSalesReps": "Tous les commerciaux",
+    "sort": "Trier par",
+    "sorts": {
+      "overdueAmount": "Montant en retard",
+      "balance": "Reste dû",
+      "daysOverdue": "Jours de retard",
+      "lastActionDate": "Dernière action",
+      "nextActionDate": "Prochaine action",
+      "name": "Nom du client"
+    },
+    "columns": {
+      "customer": "Client",
+      "days": "Retard",
+      "balance": "Reste dû",
+      "lastAction": "Dernière action",
+      "action": "Action",
+      "salesRep": "Commercial"
+    },
+    "daysOverdue_one": "{{count}} jour",
+    "daysOverdue_other": "{{count}} jours",
+    "notOverdue": "À jour",
+    "overdueOf": "dont {{amount}} en retard",
+    "invoices_one": "{{count}} facture en retard",
+    "invoices_other": "{{count}} factures en retard",
+    "noAction": "Aucune relance",
+    "lastAction": "{{action}}, {{date}}",
+    "nextAction": "Prochaine action le {{date}}",
+    "promise": "Promesse : {{amount}} le {{date}}",
+    "brokenPromises_one": "{{count}} promesse non tenue",
+    "brokenPromises_other": "{{count}} promesses non tenues",
+    "remind": "Relancer",
+    "open": "Voir",
+    "rowLabel": "Recouvrement de {{name}}",
+    "empty": {
+      "title": "Aucun client en retard",
+      "description": "Toutes les factures échues sont réglées."
+    },
+    "emptyAll": {
+      "title": "Aucune somme à encaisser",
+      "description": "Les factures validées et non réglées apparaîtront ici."
+    },
+    "noResults": {
+      "title": "Aucun client ne correspond",
+      "description": "Modifiez la recherche ou les filtres."
+    },
+    "clear": "Effacer les filtres",
+    "error": "Impossible de charger les clients à relancer.",
+    "more": "Filtres",
+    "moreCount": "Filtres ({{count}})",
+    "agingRanges": {
+      "1": "1 à 30 jours",
+      "31": "31 à 60 jours",
+      "61": "61 à 90 jours",
+      "91": "Plus de 90 jours"
+    },
+    "invoiceDue": "{{number}} · échue le {{date}}",
+    "reminders_one": "{{count}} relance",
+    "reminders_other": "{{count}} relances",
+    "invoiceRowLabel": "Recouvrement de la facture {{number}} ({{name}})",
+    "remindInvoice": "Relancer la facture {{number}} ({{name}})",
+    "emptyInvoices": {
+      "invoices": "Aucune facture en retard",
+      "upcoming": "Aucune facture à venir",
+      "unpaid": "Aucune facture impayée"
+    },
+    "noInvoiceResults": "Aucune facture ne correspond",
+    "invoiceError": "Impossible de charger les factures en retard.",
+    "searchInvoice": "Rechercher une facture",
+    "searchInvoicePlaceholder": "Client ou numéro de facture",
+    "invoiceCaptions": {
+      "invoices": "Factures en retard",
+      "upcoming": "Factures à venir",
+      "unpaid": "Factures impayées"
+    },
+    "invoiceUpcoming": "{{number}} · à payer avant le {{date}}",
+    "emptyInvoicesDescription": {
+      "invoices": "Toutes les factures échues sont réglées.",
+      "upcoming": "Les factures validées dont l’échéance n’est pas encore passée apparaîtront ici.",
+      "unpaid": "Toutes les factures validées sont réglées."
+    }
+  },
+  "actionTypes": {
+    "CALL": "Appel",
+    "NOTE": "Note",
+    "PROMISE": "Promesse",
+    "REMINDER": "Relance",
+    "REMINDER_WHATSAPP": "Relance WhatsApp",
+    "REMINDER_COPY": "Relance copiée",
+    "REMINDER_EMAIL": "Relance par e-mail"
+  },
+  "panel": {
+    "back": "Clients à relancer",
+    "close": "Fermer le client",
+    "balance": "Reste dû",
+    "overdue": "En retard",
+    "call": "Appeler",
+    "whatsapp": "WhatsApp",
+    "customer": "Fiche client",
+    "error": "Impossible de charger ce client.",
+    "readOnly": "Vous consultez le recouvrement de vos clients. Les relances, promesses et appels sont notés par le gestionnaire.",
+    "invoices": {
+      "title": "Factures à encaisser",
+      "empty": "Aucune facture à encaisser.",
+      "error": "Impossible de charger les factures.",
+      "overdue": "Échue le {{date}}",
+      "due": "À payer avant le {{date}}",
+      "remaining": "reste {{amount}}",
+      "remind": "Relancer",
+      "remindInvoice": "Relancer pour la facture {{number}}",
+      "pay": "Encaisser",
+      "payInvoice": "Encaisser la facture {{number}}",
+      "selected": "Relance en cours"
+    }
+  },
+  "reminder": {
+    "title": "Relancer {{name}}",
+    "invoice": "Facture {{number}}",
+    "template": "Modèle de message",
+    "suggested": "{{name}} (suggéré)",
+    "message": "Message (modifiable)",
+    "nextAction": "Prochaine relance (facultatif)",
+    "nextActionNote": "Note pour la prochaine relance",
+    "whatsapp": "Envoyer par WhatsApp",
+    "copy": "Copier",
+    "copied": "Message copié et relance enregistrée dans l’historique.",
+    "sent": "Relance enregistrée. WhatsApp s’ouvre avec le message.",
+    "count_one": "{{count}} relance déjà envoyée pour cette facture.",
+    "count_other": "{{count}} relances déjà envoyées pour cette facture.",
+    "last": "Dernière : le {{date}}{{template}}.",
+    "lastTemplate": " (« {{name}} »)",
+    "noTemplate": "Aucun modèle de relance actif : un administrateur peut en créer dans Paramètres, Relances.",
+    "previewError": "Impossible de préparer le message de relance.",
+    "copyFailed": "Copie impossible : sélectionnez le message et copiez-le à la main.",
+    "chooseInvoice": "Choisissez la facture à relancer dans la liste."
+  },
+  "promise": {
+    "title": "Le client promet de payer ?",
+    "date": "Date promise",
+    "amount": "Montant promis",
+    "invoice": "Facture",
+    "allInvoices": "Toutes les factures du client",
+    "invoiceOption": "{{number}} · reste {{amount}}",
+    "comment": "Commentaire (facultatif)",
+    "submit": "Noter la promesse",
+    "created": "Promesse notée.",
+    "listTitle": "Promesses",
+    "item": "{{amount}} pour le {{date}}",
+    "paid": "Payé depuis : {{amount}}",
+    "cancel": "Annuler la promesse",
+    "cancelled": "Promesse annulée.",
+    "confirm": {
+      "title": "Annuler la promesse de {{amount}} ?",
+      "message": "Elle disparaît de l’agenda. Le motif est gardé dans l’historique.",
+      "confirm": "Annuler la promesse"
+    }
+  },
+  "action": {
+    "title": "Appel ou note",
+    "type": "Type",
+    "types": {
+      "CALL": "Appel",
+      "NOTE": "Note"
+    },
+    "message": "Compte rendu",
+    "messagePlaceholder": "Ex. le client paiera vendredi",
+    "nextAction": "Prochaine action (facultatif)",
+    "nextActionNote": "Ce qu’il faudra faire",
+    "submit": "Enregistrer",
+    "created": "Enregistré dans l’historique."
+  },
+  "history": {
+    "title": "Historique",
+    "empty": "Aucune action de recouvrement pour l’instant.",
+    "error": "Impossible de charger l’historique.",
+    "meta": "{{date}} · {{user}}",
+    "invoice": "Facture {{number}}",
+    "next": "Prochaine action le {{date}}",
+    "previous": "Plus récents",
+    "older": "Plus anciens"
+  },
+  "validation": {
+    "messageRequired": "Le message ne peut pas être vide.",
+    "nextActionPast": "La prochaine action ne peut pas être dans le passé.",
+    "dateRequired": "Indiquez la date.",
+    "promisePast": "La date promise ne peut pas être passée.",
+    "amountRequired": "Indiquez le montant.",
+    "amountAbove": "Le montant dépasse le reste à payer ({{amount}}).",
+    "reportRequired": "Écrivez le compte rendu."
+  },
+  "export": {
+    "invoice": "Facture",
+    "dueDate": "Échéance",
+    "daysOverdue": "Jours de retard",
+    "lastActionDate": "Date de la dernière action",
+    "reminders": "Relances",
+    "nextAction": "Prochaine action",
+    "overdueInvoices": "Factures en retard",
+    "balance": "Encours",
+    "overdueAmount": "Dont en retard"
+  }
+}

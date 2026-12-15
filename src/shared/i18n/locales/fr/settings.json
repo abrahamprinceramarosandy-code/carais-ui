@@ -1,0 +1,379 @@
+{
+  "title": "Paramètres",
+  "description": "Visible uniquement par l’administrateur.",
+  "nav": {
+    "label": "Sections des paramètres",
+    "company": "Entreprise",
+    "invoicing": "Factures et TVA",
+    "team": "Équipe et accès",
+    "paymentTerms": "Conditions de paiement",
+    "catalog": "Catégories et unités",
+    "reminders": "Relances"
+  },
+  "form": {
+    "save": "Enregistrer",
+    "reset": "Annuler les modifications",
+    "cancel": "Annuler",
+    "saved": "Modifications enregistrées."
+  },
+  "company": {
+    "title": "Entreprise",
+    "error": "Impossible de charger les informations de l’entreprise.",
+    "sections": {
+      "identity": "Identité",
+      "legal": "Informations légales",
+      "contact": "Coordonnées"
+    },
+    "logo": {
+      "alt": "Logo de {{name}}",
+      "hint": "PNG ou JPEG, 2 Mo au plus.",
+      "upload": "Envoyer un logo",
+      "change": "Changer le logo",
+      "remove": "Retirer",
+      "uploaded": "Logo enregistré.",
+      "removed": "Logo retiré.",
+      "formatError": "Format non pris en charge : envoyez une image PNG ou JPEG.",
+      "sizeError": "Logo trop lourd : 2 Mo au plus.",
+      "removeTitle": "Retirer le logo ?",
+      "removeMessage": "Vous pourrez en envoyer un autre à tout moment.",
+      "removeConfirm": "Retirer le logo"
+    },
+    "license": "Licence valable jusqu’au {{date}}",
+    "name": "Raison sociale",
+    "legalForm": "Forme juridique",
+    "legalFormPlaceholder": "SARL, SA, entreprise individuelle…",
+    "nif": "NIF",
+    "nifPlaceholder": "Numéro d’identification fiscale",
+    "stat": "STAT",
+    "statPlaceholder": "Numéro statistique",
+    "rcs": "RCS",
+    "rcsPlaceholder": "Registre du commerce",
+    "taxRegime": "Régime fiscal",
+    "taxRegimePlaceholder": "Ex. impôt synthétique",
+    "phone": "Téléphone",
+    "phonePlaceholder": "034 12 345 67",
+    "email": "E-mail",
+    "address": "Adresse",
+    "city": "Ville"
+  },
+  "invoicing": {
+    "title": "Factures et TVA",
+    "vat": {
+      "title": "TVA",
+      "legend": "Assujettissement à la TVA",
+      "notSubject": "Non assujetti à la TVA",
+      "notSubjectHint": "Les devis et factures n’affichent pas de TVA. Cas le plus fréquent pour les PME.",
+      "subject": "Assujetti à la TVA",
+      "subjectHint": "Obligatoire à partir de 400 M Ar de chiffre d’affaires par an. À confirmer avec votre comptable.",
+      "rate": "Taux de TVA par défaut",
+      "rateUnit": "%",
+      "rateHint": "Proposé pour les nouveaux produits, modifiable produit par produit."
+    },
+    "mentions": {
+      "title": "Mentions sur les devis et factures",
+      "invoiceFooter": "Pied de facture",
+      "invoiceFooterPlaceholder": "Ex. Merci de votre confiance",
+      "terms": "Conditions générales",
+      "termsPlaceholder": "Ex. Paiement à réception de facture.",
+      "bankDetails": "Coordonnées bancaires",
+      "bankDetailsPlaceholder": "Banque, RIB",
+      "mobileMoney": "Mobile money",
+      "mobileMoneyPlaceholder": "Ex. MVola : 034 00 000 00"
+    },
+    "sequences": {
+      "title": "Numérotation des documents",
+      "description": "Préfixe, nombre de chiffres et numérotation annuelle de chaque type de document.",
+      "error": "Impossible de charger la numérotation.",
+      "editLabel": "Modifier la numérotation : {{document}}",
+      "dialogTitle": "Numérotation : {{document}}",
+      "dialogDescription": "Le compteur reprend après le dernier numéro attribué. Pour reprendre une numérotation existante, faites-le avancer.",
+      "prefix": "Préfixe",
+      "prefixHint": "20 caractères au plus : lettres, chiffres et - _ / .",
+      "padding": "Nombre de chiffres",
+      "preview": "Prochain numéro",
+      "saved": "Numérotation enregistrée.",
+      "nextNumber": "Reprendre au numéro",
+      "nextNumberHint": "Il ne peut qu’avancer : un numéro déjà attribué n’est jamais réutilisé.",
+      "nextNumberJump": "Les numéros {{from}} à {{to}} ne seront jamais attribués. Ce changement est définitif.",
+      "nextNumberJumpOne": "Le numéro {{from}} ne sera jamais attribué. Ce changement est définitif.",
+      "yearly": "Numérotation annuelle",
+      "yearlyHint": "L’année figure dans le numéro ({{example}}) et le compteur repart à 1 chaque 1er janvier.",
+      "yearlyOn": "Annuelle",
+      "yearlyOff": "Continue",
+      "continuousHint": "Sans l’année, la numérotation reprend la série continue : indiquez dans « Reprendre au numéro » celui qui suit le dernier document numéroté sans année."
+    },
+    "documentTypes": {
+      "QUOTE": "Devis",
+      "SALES_ORDER": "Commande",
+      "DELIVERY_NOTE": "Bon de livraison",
+      "INVOICE": "Facture",
+      "PRICE_REQUEST": "Demande de prix",
+      "PURCHASE_ORDER": "Bon de commande fournisseur",
+      "GOODS_RECEIPT": "Réception de marchandise",
+      "INVENTORY": "Inventaire"
+    },
+    "payment": {
+      "title": "Paiement",
+      "methods": "Moyens de paiement acceptés",
+      "methodsHint": "Affichés sur vos factures. Seuls ces moyens sont proposés pour encaisser un paiement."
+    }
+  },
+  "team": {
+    "title": "Équipe et accès",
+    "caption": "Membres de l’équipe",
+    "invite": "Inviter une personne",
+    "error": "Impossible de charger l’équipe.",
+    "empty": {
+      "title": "Personne d’autre dans l’équipe",
+      "description": "Invitez vos commerciaux, magasiniers ou gestionnaires : chacun aura son propre accès."
+    },
+    "columns": {
+      "person": "Personne",
+      "contact": "Contact",
+      "role": "Rôle",
+      "abilities": "Ce qu’elle peut faire"
+    },
+    "you": "Vous",
+    "roleLabel": "Rôle de {{name}}",
+    "roleChanged": "Nouveau rôle de {{name}} : {{role}}.",
+    "abilities": {
+      "ADMIN": "Tout, y compris les marges et les paramètres.",
+      "SALES": "Ses clients, devis et factures. Ne voit pas les prix d’achat ni les marges.",
+      "WAREHOUSE": "Stock, réceptions, inventaires, livraisons. Ne voit pas les montants de vente.",
+      "MANAGER": "Factures, paiements, relances et achats."
+    },
+    "adminConfirm": {
+      "title": "Donner tous les droits à {{name}} ?",
+      "message": "Un administrateur voit les marges, gère l’équipe et modifie les paramètres de l’entreprise.",
+      "confirm": "Nommer administrateur"
+    },
+    "actionsLabel": "Actions pour {{name}}",
+    "actions": {
+      "edit": "Modifier les coordonnées",
+      "resendInvitation": "Renvoyer l’invitation",
+      "newLink": "Lien pour changer de mot de passe",
+      "deactivate": "Désactiver l’accès",
+      "reactivate": "Réactiver l’accès"
+    },
+    "deactivateConfirm": {
+      "title": "Désactiver l’accès de {{name}} ?",
+      "message": "{{name}} ne pourra plus se connecter. Son historique est conservé et vous pourrez réactiver son accès.",
+      "confirm": "Désactiver"
+    },
+    "deactivated": "Accès de {{name}} désactivé.",
+    "reactivated": "Accès de {{name}} réactivé.",
+    "updated": "Coordonnées enregistrées.",
+    "form": {
+      "inviteTitle": "Inviter une personne",
+      "inviteDescription": "Vous recevrez un lien à lui envoyer pour qu’elle choisisse son mot de passe.",
+      "editTitle": "Modifier les coordonnées",
+      "fullName": "Nom complet",
+      "phone": "Téléphone",
+      "phonePlaceholder": "034 12 345 67",
+      "phoneHint": "Facultatif : sert aussi d’identifiant de connexion et pour envoyer l’invitation par WhatsApp.",
+      "email": "E-mail",
+      "role": "Rôle",
+      "submitInvite": "Créer l’invitation",
+      "submitEdit": "Enregistrer",
+      "cancel": "Annuler",
+      "emailHint": "Obligatoire : reçoit les codes de connexion."
+    },
+    "invitation": {
+      "title": "Invitation prête",
+      "titleLink": "Nouveau lien prêt",
+      "description": "Envoyez ce lien à {{name}}. Il est valable jusqu’au {{date}} à {{time}}.",
+      "link": "Lien à envoyer",
+      "message": "Message",
+      "whatsapp": "Envoyer par WhatsApp",
+      "copyMessage": "Copier le message",
+      "copyLink": "Copier le lien",
+      "copied": "Copié",
+      "copyFailed": "Copie impossible : sélectionnez le lien et copiez-le à la main.",
+      "done": "Terminé"
+    }
+  },
+  "paymentTerms": {
+    "title": "Conditions de paiement",
+    "caption": "Conditions de paiement",
+    "description": "Proposées sur la fiche client, les devis et les factures. La condition par défaut s’applique aux nouveaux clients.",
+    "add": "Ajouter une condition",
+    "error": "Impossible de charger les conditions de paiement.",
+    "empty": {
+      "title": "Aucune condition de paiement",
+      "description": "Ajoutez par exemple « Comptant » ou « 30 jours »."
+    },
+    "rule": {
+      "immediate": "Le client paie à réception",
+      "endOfMonth": "Le client paie en fin de mois",
+      "days_one": "Le client paie sous {{count}} jour",
+      "days_other": "Le client paie sous {{count}} jours",
+      "daysEndOfMonth_one": "Le client paie sous {{count}} jour, fin de mois",
+      "daysEndOfMonth_other": "Le client paie sous {{count}} jours, fin de mois"
+    },
+    "actionsLabel": "Actions pour « {{label}} »",
+    "actions": {
+      "edit": "Modifier",
+      "makeDefault": "Proposer par défaut",
+      "deactivate": "Désactiver",
+      "reactivate": "Réactiver"
+    },
+    "madeDefault": "« {{label}} » est maintenant proposée par défaut.",
+    "deactivated": "« {{label}} » désactivée.",
+    "reactivated": "« {{label}} » réactivée.",
+    "saved": "Condition enregistrée.",
+    "form": {
+      "addTitle": "Nouvelle condition de paiement",
+      "editTitle": "Modifier la condition",
+      "label": "Libellé",
+      "labelPlaceholder": "Ex. 30 jours",
+      "days": "Délai en jours",
+      "daysHint": "0 = le client paie à réception.",
+      "endOfMonth": "Reporter l’échéance en fin de mois",
+      "isDefault": "Proposer par défaut aux nouveaux clients",
+      "preview": "Sur les documents : {{rule}}.",
+      "submit": "Enregistrer",
+      "cancel": "Annuler"
+    }
+  },
+  "catalog": {
+    "title": "Catégories et unités",
+    "productCount_one": "{{count}} produit",
+    "productCount_other": "{{count}} produits",
+    "inUse_one": "Utilisée par {{count}} produit : elle ne peut pas être supprimée.",
+    "inUse_other": "Utilisée par {{count}} produits : elle ne peut pas être supprimée.",
+    "editLabel": "Modifier « {{name}} »",
+    "deleteLabel": "Supprimer « {{name}} »",
+    "saved": "« {{name}} » enregistrée.",
+    "deleted": "« {{name}} » supprimée.",
+    "cancel": "Annuler",
+    "submit": "Enregistrer",
+    "categories": {
+      "title": "Catégories de produits",
+      "description": "Pour ranger les produits et filtrer le stock.",
+      "error": "Impossible de charger les catégories.",
+      "add": "Ajouter une catégorie",
+      "addTitle": "Nouvelle catégorie",
+      "editTitle": "Renommer la catégorie",
+      "name": "Nom de la catégorie",
+      "namePlaceholder": "Ex. Boissons",
+      "empty": {
+        "title": "Aucune catégorie",
+        "description": "Créez des catégories pour ranger vos produits : Boissons, Quincaillerie, Épicerie…"
+      },
+      "deleteConfirm": {
+        "title": "Supprimer la catégorie « {{name}} » ?",
+        "message": "Elle ne sera plus proposée sur les fiches produit.",
+        "confirm": "Supprimer"
+      }
+    },
+    "units": {
+      "title": "Unités",
+      "description": "Unités de vente et de stock des produits.",
+      "error": "Impossible de charger les unités.",
+      "add": "Ajouter une unité",
+      "addTitle": "Nouvelle unité",
+      "editTitle": "Modifier l’unité",
+      "name": "Nom de l’unité",
+      "namePlaceholder": "Ex. Carton",
+      "allowDecimals": "Quantités à virgule",
+      "allowDecimalsHint": "Activé : 2,5 kg ou 0,75 litre sont possibles. Désactivé : nombres entiers seulement (pièce, sac, carton), partout où l’on saisit une quantité.",
+      "decimals": "quantités à virgule",
+      "integers": "quantités entières",
+      "empty": {
+        "title": "Aucune unité",
+        "description": "Ajoutez les unités de vos produits : pièce, kg, litre, carton…"
+      },
+      "deleteConfirm": {
+        "title": "Supprimer l’unité « {{name}} » ?",
+        "message": "Elle ne sera plus proposée sur les fiches produit.",
+        "confirm": "Supprimer"
+      }
+    },
+    "dormant": {
+      "title": "Produits dormants",
+      "description": "Un produit en stock qui ne se vend plus immobilise de l’argent. Carais le signale dans le stock pour que vous puissiez réagir (promotion, déstockage).",
+      "label": "Produit dormant après",
+      "hint": "Seuls les produits actifs encore en stock sont concernés.",
+      "option_one": "{{count}} jour sans vente",
+      "option_other": "{{count}} jours sans vente"
+    }
+  },
+  "validation": {
+    "nameRequired": "Saisissez la raison sociale.",
+    "emailFormat": "Adresse e-mail invalide.",
+    "phoneFormat": "Numéro de téléphone invalide.",
+    "vatRate": "Saisissez un taux entre 0 et 100, avec 2 décimales au plus (ex. 20 ou 20,5).",
+    "prefixRequired": "Saisissez un préfixe : il distingue les types de documents.",
+    "prefixFormat": "20 caractères au plus : lettres, chiffres et - _ / .",
+    "fullNameRequired": "Saisissez le nom de la personne.",
+    "labelRequired": "Saisissez un libellé.",
+    "labelMax": "60 caractères au plus.",
+    "daysFormat": "Saisissez un nombre de jours entre 0 et 365.",
+    "itemNameRequired": "Saisissez un nom.",
+    "nextNumberFormat": "Saisissez un nombre entier supérieur à 0.",
+    "nextNumberBackwards": "Le prochain numéro ne peut pas revenir en arrière (minimum : {{min}}).",
+    "paymentMethodsRequired": "Cochez au moins un moyen de paiement.",
+    "emailRequired": "L’e-mail est obligatoire : les codes de connexion sont envoyés par e-mail."
+  },
+  "reminders": {
+    "title": "Messages de relance",
+    "description": "Messages proposés pour relancer un client, selon le retard de la facture. Ils restent modifiables au moment de l’envoi.",
+    "add": "Nouveau modèle",
+    "caption": "Modèles de relance",
+    "error": "Impossible de charger les modèles de relance.",
+    "empty": {
+      "title": "Aucun modèle de relance",
+      "description": "Créez un premier message : il sera proposé pour relancer les factures en retard."
+    },
+    "fromDays_one": "Proposé à partir de {{count}} jour de retard",
+    "fromDays_other": "Proposé à partir de {{count}} jours de retard",
+    "fromDue": "Proposé dès l’échéance",
+    "usage_one": "Utilisé {{count}} fois",
+    "usage_other": "Utilisé {{count}} fois",
+    "unused": "Jamais utilisé",
+    "actionsLabel": "Actions sur le modèle {{name}}",
+    "actions": {
+      "edit": "Modifier",
+      "deactivate": "Désactiver",
+      "reactivate": "Réactiver",
+      "remove": "Supprimer"
+    },
+    "saved": "Modèle enregistré.",
+    "deactivated": "Modèle « {{name}} » désactivé.",
+    "reactivated": "Modèle « {{name}} » réactivé.",
+    "removed": "Modèle « {{name}} » supprimé.",
+    "confirmRemove": {
+      "title": "Supprimer le modèle « {{name}} » ?",
+      "message": "Les relances déjà envoyées gardent leur texte. Cette action est définitive.",
+      "confirm": "Supprimer le modèle"
+    },
+    "form": {
+      "createTitle": "Nouveau modèle de relance",
+      "editTitle": "Modifier le modèle de relance",
+      "name": "Nom du modèle",
+      "namePlaceholder": "Ex. Rappel aimable",
+      "minDaysOverdue": "Proposé à partir de (jours de retard)",
+      "minDaysOverdueHint": "Le modèle le plus adapté au retard de la facture est proposé en premier.",
+      "body": "Message",
+      "variables": "Insérer une information",
+      "variablesHint": "Remplacées à l’envoi par les données de la facture.",
+      "variableNames": {
+        "client": "Client",
+        "numéro": "N° de facture",
+        "montant": "Montant dû",
+        "date": "Échéance",
+        "entreprise": "Votre entreprise"
+      },
+      "insert": "Insérer {{label}}",
+      "isActive": "Proposer ce modèle",
+      "cancel": "Annuler",
+      "submit": "Enregistrer"
+    },
+    "validation": {
+      "nameRequired": "Saisissez le nom du modèle.",
+      "bodyRequired": "Écrivez le message.",
+      "days": "Saisissez un nombre de jours (0 ou plus).",
+      "unknownVariable": "Information inconnue : {{variable}}. Utilisez les boutons « Insérer une information »."
+    }
+  }
+}

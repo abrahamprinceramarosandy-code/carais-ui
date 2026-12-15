@@ -1,0 +1,169 @@
+{
+  "list": {
+    "title": "Clients",
+    "description": "Coordonnées, encours et retards de paiement de vos clients.",
+    "new": "Nouveau client",
+    "searchLabel": "Rechercher un client",
+    "searchPlaceholder": "Nom, téléphone ou NIF",
+    "caption": "Liste des clients",
+    "columns": {
+      "name": "Client",
+      "phone": "Téléphone",
+      "city": "Ville",
+      "salesRep": "Commercial",
+      "balance": "Encours",
+      "status": "Statut"
+    },
+    "filters": {
+      "label": "Filtres",
+      "withBalance": "Doivent de l’argent",
+      "overdue": "En retard de paiement",
+      "overLimit": "Plafond dépassé",
+      "salesRep": "Commercial",
+      "allSalesReps": "Tous les commerciaux",
+      "city": "Ville",
+      "cityPlaceholder": "Toutes les villes",
+      "status": "Statut",
+      "statusAll": "Actifs et inactifs",
+      "statusActive": "Actifs",
+      "statusInactive": "Inactifs",
+      "clear": "Effacer les filtres",
+      "more": "Filtres",
+      "moreCount": "Filtres ({{count}})"
+    },
+    "empty": {
+      "title": "Aucun client",
+      "description": "Créez votre premier client pour préparer devis et factures.",
+      "action": "Créer votre premier client"
+    },
+    "noResults": {
+      "title": "Aucun client trouvé",
+      "description": "Aucun client ne correspond à ces critères."
+    },
+    "error": "Impossible de charger les clients",
+    "overdueAmount": "{{amount}} en retard",
+    "nothingDue": "Rien à payer",
+    "openCustomer": "Ouvrir la fiche de {{name}}"
+  },
+  "type": {
+    "COMPANY": "Entreprise",
+    "INDIVIDUAL": "Particulier"
+  },
+  "detail": {
+    "back": "Clients",
+    "call": "Appeler",
+    "whatsapp": "WhatsApp",
+    "edit": "Modifier",
+    "deactivate": "Désactiver",
+    "reactivate": "Réactiver",
+    "salesRep": "Commercial : {{name}}",
+    "balance": "Reste à payer",
+    "overdue": "Dont en retard",
+    "credit": "Plafond d’encours",
+    "creditUsage": "{{balance}} sur {{limit}}",
+    "noCreditLimit": "Aucun plafond défini",
+    "tabs": {
+      "info": "Informations",
+      "contacts": "Contacts",
+      "history": "Historique"
+    },
+    "notFound": {
+      "title": "Client introuvable",
+      "description": "Ce client n’existe pas ou n’appartient pas à votre entreprise.",
+      "back": "Retour à la liste des clients"
+    },
+    "error": "Impossible de charger ce client",
+    "info": {
+      "phone": "Téléphone",
+      "email": "E-mail",
+      "address": "Adresse",
+      "city": "Ville",
+      "nif": "NIF",
+      "stat": "STAT",
+      "salesRep": "Commercial responsable",
+      "paymentTerm": "Conditions de paiement",
+      "creditLimit": "Plafond d’encours",
+      "notes": "Notes",
+      "createdAt": "Client depuis le",
+      "empty": "Non renseigné"
+    },
+    "history": {
+      "caption": "Historique du client",
+      "error": "Impossible de charger l’historique.",
+      "empty": "Aucun historique pour ce client.",
+      "emptyDescription": "Devis, commandes, livraisons, factures, paiements et relances apparaîtront ici.",
+      "emptyAction": "Créer un devis",
+      "emptyFiltered": "Rien dans cette catégorie pour ce client.",
+      "rowLabel": "{{title}}, {{date}}",
+      "dateBy": "{{date}} · par {{user}}",
+      "filters": {
+        "label": "Filtrer l’historique",
+        "all": "Tout",
+        "documents": "Documents",
+        "payments": "Paiements",
+        "collection": "Relances et promesses"
+      }
+    },
+    "deactivateConfirm": {
+      "title": "Désactiver ce client ?",
+      "message": "Il n’apparaîtra plus dans la liste par défaut. Son historique est conservé et vous pourrez le réactiver.",
+      "confirm": "Désactiver"
+    },
+    "deactivated": "Client désactivé.",
+    "reactivated": "Client réactivé.",
+    "newQuote": "Nouveau devis",
+    "newInvoice": "Nouvelle facture"
+  },
+  "contacts": {
+    "emptyDescription": "Ajoutez les personnes à contacter chez ce client.",
+    "deleteMessage": "{{name}} sera retiré de la fiche du client."
+  },
+  "form": {
+    "createTitle": "Nouveau client",
+    "editTitle": "Modifier le client",
+    "sections": {
+      "identity": "Identité",
+      "contact": "Coordonnées",
+      "commercial": "Conditions commerciales"
+    },
+    "type": "Type de client",
+    "name": "Nom ou raison sociale",
+    "phone": "Téléphone",
+    "phonePlaceholder": "034 12 345 67",
+    "email": "E-mail",
+    "address": "Adresse",
+    "city": "Ville",
+    "nif": "NIF",
+    "stat": "STAT",
+    "salesRep": "Commercial responsable",
+    "salesRepNone": "Aucun",
+    "salesRepLocked": "Seul l’administrateur peut confier ce client à un autre commercial.",
+    "paymentTerm": "Conditions de paiement",
+    "paymentTermDefault": "Condition par défaut de l’entreprise",
+    "creditLimit": "Plafond d’encours",
+    "creditLimitHint": "Laissez vide s’il n’y a pas de plafond.",
+    "notes": "Notes internes",
+    "submitCreate": "Créer le client",
+    "submitEdit": "Enregistrer",
+    "cancel": "Annuler",
+    "created": "Client créé.",
+    "updated": "Modifications enregistrées.",
+    "duplicates": {
+      "title": "Un client semblable existe déjà",
+      "open": "Voir la fiche",
+      "confirm": "Créer quand même",
+      "cancel": "Corriger la saisie"
+    }
+  },
+  "validation": {
+    "nameRequired": "Saisissez le nom du client.",
+    "phoneRequired": "Saisissez un numéro de téléphone.",
+    "phoneFormat": "Numéro de téléphone invalide (ex. 034 12 345 67).",
+    "emailFormat": "Adresse e-mail invalide."
+  },
+  "export": {
+    "type": "Type",
+    "overdue": "Dont en retard",
+    "credit": "Plafond d’encours"
+  }
+}

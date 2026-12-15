@@ -1,0 +1,66 @@
+<!-- Maquette « Mobile — Accueil » — extrait statique du design V1 (police : DM Sans). Référence visuelle : ../screens/08-mobile-accueil.png -->
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8">
+<title>Aure mobile — Accueil</title>
+
+</head>
+<body>
+<x-dc>
+
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: #F7F6F2; color: #1B2430; font-family: 'DM Sans', system-ui, sans-serif; display: flex; flex-direction: column; box-sizing: border-box">
+<div style="flex: 1; overflow: hidden; padding: 20px 18px 0; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; align-items: center; gap: 10px">
+<svg width="26" height="26"  viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M5 19a9 9 0 0 1 18 0" stroke="#A4501E" stroke-width="2.6" stroke-linecap="round"></path><path d="M3 23h22" stroke="#1B2430" stroke-width="2.6" stroke-linecap="round"></path></svg>
+<span style="flex: 1; font-size: 15px; font-weight: 600">Quincaillerie Ravao</span>
+<button aria-label="Alertes : 4 nouvelles" style="position: relative; width: 44px; height: 44px; border-radius: 12px; border: 1px solid #E4E1D8; background: #FFFFFF; color: #1B2430; display: grid; place-items: center"><svg width="20" height="20"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9z"></path><path d="M10 20a2 2 0 0 0 4 0"></path></svg><span style="position: absolute; top: 5px; right: 5px; min-width: 16px; height: 16px; border-radius: 8px; background: #B42318; color: #FFFFFF; font-size: 10px; font-weight: 700; display: grid; place-items: center">4</span></button>
+</div>
+<h1 style="margin: 0; font-size: 26px; font-weight: 700">Bonjour Hanta</h1>
+
+<a href="#" style="background: #1B2430; color: #F7F6F2; border-radius: 18px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 14px; color: #C9CDD4">À encaisser</span>
+<span style="font-size: 30px; font-weight: 700; letter-spacing: -0.4px">7 250 000 Ar</span>
+<span style="font-size: 14px; color: #F2C49B; font-weight: 600">dont 2 900 000 Ar en retard</span>
+<span style="margin-top: 8px; align-self: flex-start; height: 40px; padding: 0 14px; border-radius: 10px; background: #A4501E; color: #FFFFFF; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center">Voir et relancer</span>
+</a>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; color: #5B6472">Ventes du mois</span><span style="font-size: 20px; font-weight: 700">18,4 M Ar</span><span style="font-size: 12px; color: #1F6B40; font-weight: 600">+12 %</span></div>
+<div style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; color: #5B6472">À commander</span><span style="font-size: 20px; font-weight: 700">6 produits</span><span style="font-size: 12px; color: #9B1C12; font-weight: 600">2 en rupture</span></div>
+</div>
+
+<section aria-labelledby="mtodo" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 14px">
+<h2 id="mtodo" style="margin: 0; padding: 14px 16px 6px; font-size: 16px; font-weight: 700">À faire aujourd'hui</h2>
+<div style="display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-top: 1px solid #EFECE5">
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #B42318; flex: none"></span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">Relancer Épicerie Soa</span><span style="font-size: 13px; color: #5B6472">1 200 000 Ar · 45 j de retard</span></span>
+<svg width="18" height="18"  viewBox="0 0 24 24" fill="none" stroke="#5B6472" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-top: 1px solid #EFECE5">
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #B7791F; flex: none"></span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">Encaisser Ets Randria</span><span style="font-size: 13px; color: #5B6472">Promesse : 800 000 Ar aujourd'hui</span></span>
+<svg width="18" height="18"  viewBox="0 0 24 24" fill="none" stroke="#5B6472" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-top: 1px solid #EFECE5">
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #B7791F; flex: none"></span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">Commander du ciment</span><span style="font-size: 13px; color: #5B6472">Plus que 8 sacs</span></span>
+<svg width="18" height="18"  viewBox="0 0 24 24" fill="none" stroke="#5B6472" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m9 6 6 6-6 6"></path></svg>
+</div>
+</section>
+</div>
+
+<button aria-label="Nouveau : vente, client, encaissement" style="position: absolute; right: 18px; bottom: 96px; width: 60px; height: 60px; border-radius: 30px; border: 0; background: #A4501E; color: #FFFFFF; display: grid; place-items: center; box-shadow: 0 6px 16px rgba(27,36,48,0.25)"><svg width="26" height="26"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
+
+<nav aria-label="Navigation" style="height: 76px; flex: none; background: #FFFFFF; border-top: 1px solid #E4E1D8; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding-bottom: 8px; box-sizing: border-box">
+<a href="#" aria-current="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #A4501E; text-decoration: none; font-size: 12px; font-weight: 700"><svg width="22" height="22"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Accueil</a>
+<a href="#" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #5B6472; text-decoration: none; font-size: 12px; font-weight: 500"><svg width="22" height="22"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"></path><path d="M9 8h6M9 12h6"></path></svg>Ventes</a>
+<a href="#" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #5B6472; text-decoration: none; font-size: 12px; font-weight: 500"><svg width="22" height="22"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20a6.5 6.5 0 0 1 13 0"></path><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"></path></svg>Clients</a>
+<a href="#" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #5B6472; text-decoration: none; font-size: 12px; font-weight: 500"><svg width="22" height="22"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"></path><path d="M3 7.5 12 12l9-4.5M12 12v9"></path></svg>Stock</a>
+<a href="#" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #5B6472; text-decoration: none; font-size: 12px; font-weight: 500"><svg width="22" height="22"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="12" r="1.3"></circle><circle cx="12" cy="12" r="1.3"></circle><circle cx="19" cy="12" r="1.3"></circle></svg>Plus</a>
+</nav>
+</div>
+</x-dc>
+
+
+
+</body></html>

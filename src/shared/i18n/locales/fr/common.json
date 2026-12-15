@@ -1,0 +1,312 @@
+{
+  "actions": {
+    "retry": "Réessayer",
+    "back": "Retour",
+    "close": "Fermer",
+    "logout": "Se déconnecter",
+    "reload": "Recharger la page",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe",
+    "cancel": "Annuler",
+    "edit": "Modifier",
+    "save": "Enregistrer",
+    "add": "Ajouter",
+    "delete": "Supprimer",
+    "clearSearch": "Effacer la recherche"
+  },
+  "status": {
+    "loading": "Chargement…"
+  },
+  "errors": {
+    "network": "Impossible de joindre le serveur. Vérifiez votre connexion internet.",
+    "server": "Une erreur est survenue de notre côté. Réessayez dans un instant.",
+    "forbidden": "Vous n’avez pas les droits pour cette action.",
+    "notFound": "Élément introuvable.",
+    "tooManyRequests": "Trop de tentatives. Réessayez plus tard.",
+    "invalid": "Certains champs sont invalides.",
+    "unknown": "Une erreur inattendue est survenue."
+  },
+  "banners": {
+    "offline": "Pas de connexion internet. Les modifications sont désactivées.",
+    "serverWaking": "Le serveur démarre… Cela peut prendre jusqu’à une minute.",
+    "updateAvailable": "Une nouvelle version de {{app}} est disponible. Enregistrez votre saisie avant de mettre à jour.",
+    "updateNow": "Mettre à jour",
+    "updateLater": "Plus tard"
+  },
+  "nav": {
+    "main": "Navigation principale",
+    "skipToContent": "Aller au contenu",
+    "home": "Accueil",
+    "sales": "Ventes",
+    "collections": "À encaisser",
+    "customers": "Clients",
+    "stock": "Stock",
+    "purchases": "Achats",
+    "settings": "Paramètres",
+    "profile": "Mon profil",
+    "more": "Plus",
+    "moreTitle": "Plus d’options",
+    "userMenu": "Menu du compte"
+  },
+  "quickCreate": {
+    "open": "Créer : devis, facture, client…",
+    "title": "Créer",
+    "quote": "Nouveau devis",
+    "customer": "Nouveau client",
+    "invoice": "Nouvelle facture",
+    "payment": "Encaisser"
+  },
+  "roles": {
+    "ADMIN": "Administrateur",
+    "SALES": "Commercial",
+    "WAREHOUSE": "Magasinier",
+    "MANAGER": "Gestionnaire"
+  },
+  "account": {
+    "companyRole": "{{company}} · {{role}}"
+  },
+  "forbidden": {
+    "title": "Accès réservé",
+    "description": "Votre rôle ne donne pas accès à cette page.",
+    "backHome": "Retour à l’accueil"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "description": "L’adresse saisie ne correspond à aucune page.",
+    "backHome": "Retour à l’accueil"
+  },
+  "routeError": {
+    "title": "La page n’a pas pu s’afficher",
+    "description": "Une nouvelle version de l’application est peut-être disponible. Rechargez la page.",
+    "offlineTitle": "Page indisponible hors connexion",
+    "offlineDescription": "Cette page n’a pas encore été ouverte sur cet appareil. Elle s’affichera au retour du réseau."
+  },
+  "sessionError": {
+    "title": "Impossible de vérifier votre session"
+  },
+  "pagination": {
+    "label": "Pagination",
+    "range": "{{from}}–{{to}} sur {{total}}",
+    "page": "Page {{page}} sur {{pageCount}}",
+    "previous": "Page précédente",
+    "next": "Page suivante"
+  },
+  "confirm": {
+    "reason": "Motif",
+    "reasonRequired": "Indiquez le motif.",
+    "reasonOptional": "Motif (facultatif)"
+  },
+  "statuses": {
+    "customerActive": "Actif",
+    "customerInactive": "Inactif",
+    "creditOk": "Dans le plafond",
+    "creditNear": "Proche du plafond",
+    "creditOver": "Plafond dépassé",
+    "overdue": "En retard",
+    "upToDate": "À jour",
+    "stockInStock": "En stock",
+    "stockLow": "Stock bas",
+    "stockOut": "Rupture",
+    "productActive": "Actif",
+    "productInactive": "Inactif",
+    "productDormant": "Dormant",
+    "movementIn": "Entrée",
+    "movementOut": "Sortie",
+    "movementAdjustment": "Ajustement",
+    "movementInventory": "Inventaire",
+    "movementInitial": "Stock initial",
+    "inventoryInProgress": "En cours",
+    "inventoryValidated": "Validé",
+    "inventoryCancelled": "Annulé",
+    "countExact": "Juste",
+    "countMissing": "Manque",
+    "countSurplus": "Surplus",
+    "userActive": "Actif",
+    "userInvited": "Invitation envoyée",
+    "userInactive": "Désactivé",
+    "termDefault": "Par défaut",
+    "termInactive": "Désactivée",
+    "quoteDraft": "Brouillon",
+    "quoteSent": "Envoyé",
+    "quoteAccepted": "Accepté",
+    "quoteRefused": "Refusé",
+    "quoteExpired": "Expiré",
+    "quoteConverted": "Transformé en commande",
+    "quoteCancelled": "Annulé",
+    "orderConfirmed": "Confirmée",
+    "orderPartiallyDelivered": "Partiellement livrée",
+    "orderDelivered": "Livrée",
+    "orderCancelled": "Annulée",
+    "deliveryPrepared": "Préparé",
+    "deliveryDelivered": "Livré",
+    "deliveryCancelled": "Annulé",
+    "invoiceDraft": "Brouillon",
+    "invoiceIssued": "Émise",
+    "invoicePartiallyPaid": "Partiellement payée",
+    "invoicePaid": "Payée",
+    "invoiceOverdue": "En retard",
+    "invoiceCancelled": "Annulée",
+    "paymentRecorded": "Encaissé",
+    "paymentCancelled": "Annulé",
+    "promisePending": "En attente",
+    "promiseKept": "Tenue",
+    "promiseBroken": "Non tenue",
+    "promiseCancelled": "Annulée",
+    "templateInactive": "Désactivé",
+    "priceRequestDraft": "Brouillon",
+    "priceRequestSent": "Envoyée",
+    "priceRequestClosed": "Clôturée",
+    "priceRequestCancelled": "Annulée",
+    "offerPending": "En attente",
+    "offerAnswered": "Offre reçue",
+    "offerDeclined": "Pas d’offre",
+    "purchaseOrderDraft": "Brouillon",
+    "purchaseOrderSent": "Envoyé",
+    "purchaseOrderPartiallyReceived": "Partiellement reçu",
+    "purchaseOrderReceived": "Reçu",
+    "purchaseOrderCancelled": "Annulé",
+    "receiptDraft": "Brouillon",
+    "receiptValidated": "Entrée en stock",
+    "receiptComplete": "Complet",
+    "receiptMissing": "Manque",
+    "receiptSurplus": "Surplus"
+  },
+  "lists": {
+    "noResults": {
+      "title": "Aucun document ne correspond",
+      "description": "Modifiez la recherche ou les filtres."
+    },
+    "clearFilters": "Effacer les filtres",
+    "totalsFiltered": "Toutes les pages de la sélection."
+  },
+  "quantity": {
+    "integerOnly": "Quantité entière attendue : l’unité « {{unit}} » ne se fractionne pas.",
+    "integerHint": "Nombre entier ({{unit}})."
+  },
+  "activity": {
+    "title": "Historique",
+    "empty": "Aucune action enregistrée.",
+    "by": "par {{user}}"
+  },
+  "pdf": {
+    "preview": "Aperçu PDF",
+    "download": "Télécharger le PDF",
+    "share": "Partager le PDF",
+    "error": "Le PDF n’a pas pu être généré. Réessayez dans un instant."
+  },
+  "contacts": {
+    "add": "Ajouter un contact",
+    "emptyTitle": "Aucun interlocuteur",
+    "editLabel": "Modifier {{name}}",
+    "deleteLabel": "Supprimer {{name}}",
+    "form": {
+      "addTitle": "Nouvel interlocuteur",
+      "editTitle": "Modifier l’interlocuteur",
+      "name": "Nom",
+      "position": "Fonction",
+      "positionPlaceholder": "Responsable achats",
+      "phone": "Téléphone",
+      "email": "E-mail",
+      "save": "Enregistrer",
+      "cancel": "Annuler"
+    },
+    "deleteConfirm": {
+      "title": "Supprimer cet interlocuteur ?",
+      "confirm": "Supprimer"
+    },
+    "saved": "Interlocuteur enregistré.",
+    "deleted": "Interlocuteur supprimé.",
+    "validation": {
+      "nameRequired": "Saisissez le nom de l’interlocuteur.",
+      "phoneFormat": "Numéro de téléphone invalide (ex. 034 12 345 67).",
+      "emailFormat": "Adresse e-mail invalide.",
+      "phoneOrEmail": "Indiquez un téléphone ou un e-mail."
+    }
+  },
+  "productPicker": {
+    "stock": "En stock : {{stock}}",
+    "already": "Déjà ajouté"
+  },
+  "quickProduct": {
+    "createHint": "Produit absent du catalogue ?",
+    "createLink": "Créer un produit",
+    "title": "Nouveau produit",
+    "description": "L’essentiel pour l’ajouter tout de suite. Catégorie, TVA, seuil d’alerte et photo se complètent ensuite dans la fiche produit.",
+    "name": "Nom du produit",
+    "reference": "Référence",
+    "referencePlaceholder": "BOI-001",
+    "unit": "Unité",
+    "unitPlaceholder": "Choisir une unité",
+    "salePrice": "Prix de vente",
+    "purchasePrice": "Prix d’achat",
+    "pricesHint": "Prix hors taxes. Laissés vides, ils valent 0 Ar.",
+    "unitsError": "Impossible de charger les unités.",
+    "cancel": "Annuler",
+    "submit": "Créer et ajouter",
+    "created": "Produit « {{name}} » créé et ajouté.",
+    "validation": {
+      "nameRequired": "Saisissez le nom du produit.",
+      "referenceRequired": "Saisissez une référence.",
+      "unitRequired": "Choisissez une unité."
+    }
+  },
+  "search": {
+    "open": "Rechercher",
+    "placeholder": "Rechercher un client, un produit, une facture…",
+    "title": "Rechercher",
+    "label": "Client, produit, fournisseur ou numéro de document",
+    "hint": "Tapez au moins 2 caractères : nom, téléphone, référence ou numéro de document.",
+    "none": "Aucun résultat pour « {{q}} ».",
+    "error": "Recherche impossible dans cette rubrique.",
+    "draft": "Brouillon",
+    "seeAll": "Voir les {{count}} résultats",
+    "groups": {
+      "customers": "Clients",
+      "products": "Produits",
+      "suppliers": "Fournisseurs",
+      "quotes": "Devis",
+      "orders": "Commandes",
+      "invoices": "Factures",
+      "deliveryNotes": "Bons de livraison",
+      "purchaseOrders": "Bons de commande fournisseur"
+    }
+  },
+  "bell": {
+    "label": "Alertes : {{count}}",
+    "labelNone": "Alertes : aucune",
+    "title": "Alertes",
+    "none": "Rien à signaler pour le moment.",
+    "error": "Impossible de charger les alertes.",
+    "overdueInvoices_one": "{{count}} facture en retard",
+    "overdueInvoices_other": "{{count}} factures en retard",
+    "brokenPromises_one": "{{count}} promesse non tenue ces 30 derniers jours",
+    "brokenPromises_other": "{{count}} promesses non tenues ces 30 derniers jours",
+    "agendaToday_one": "{{count}} relance ou promesse à suivre aujourd’hui",
+    "agendaToday_other": "{{count}} relances ou promesses à suivre aujourd’hui",
+    "restock_one": "{{count}} produit sous le seuil ou en rupture",
+    "restock_other": "{{count}} produits sous le seuil ou en rupture",
+    "overCredit_one": "{{count}} client au-delà de son plafond d’encours",
+    "overCredit_other": "{{count}} clients au-delà de leur plafond d’encours",
+    "dormant_one": "{{count}} produit dormant",
+    "dormant_other": "{{count}} produits dormants"
+  },
+  "export": {
+    "button": "Exporter",
+    "label": "Exporter la liste filtrée (CSV, Excel)",
+    "done_one": "{{count}} ligne exportée.",
+    "done_other": "{{count}} lignes exportées.",
+    "truncated": "Seules les {{count}} premières lignes sont exportées : affinez les filtres."
+  },
+  "paymentMethods": {
+    "CASH": "Espèces",
+    "MVOLA": "MVola",
+    "ORANGE_MONEY": "Orange Money",
+    "AIRTEL_MONEY": "Airtel Money",
+    "BANK_TRANSFER": "Virement",
+    "CHEQUE": "Chèque",
+    "OTHER": "Autre"
+  },
+  "statusChips": {
+    "count": "{{label}} ({{count}})"
+  }
+}

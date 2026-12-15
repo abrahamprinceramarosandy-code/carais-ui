@@ -1,0 +1,144 @@
+<!-- Maquette « Paramètres » — extrait statique du design V1 (police : DM Sans). Référence visuelle : ../screens/14-parametres.png -->
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8">
+<title>Aure — Paramètres</title>
+
+</head>
+<body>
+<x-dc>
+
+<div style="min-height: 1500px; background: #F7F6F2; color: #1B2430; font-family: 'DM Sans', system-ui, sans-serif; display: flex; flex-wrap: wrap; align-items: stretch">
+
+<nav aria-label="Navigation principale" style="flex: 1 1 220px; background: #1B2430; color: #C9CDD4; padding: 24px 16px; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; align-items: center; gap: 10px; padding: 4px 12px 28px">
+<svg width="30" height="30"  viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M5 19a9 9 0 0 1 18 0" stroke="#E8A774" stroke-width="2.6" stroke-linecap="round"></path><path d="M3 23h22" stroke="#F7F6F2" stroke-width="2.6" stroke-linecap="round"></path></svg>
+<span style="font-size: 24px; font-weight: 700; color: #F7F6F2; letter-spacing: 0.3px">Aure</span>
+</div>
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 8px; color: #C9CDD4; text-decoration: none; font-size: 15px; font-weight: 500"><svg width="20" height="20"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg><span>Accueil</span></a>
+<a href="VentesListe.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 8px; color: #C9CDD4; text-decoration: none; font-size: 15px; font-weight: 500"><svg width="20" height="20"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"></path><path d="M9 8h6M9 12h6"></path></svg><span>Ventes</span></a>
+<a href="Recouvrement.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 8px; color: #C9CDD4; text-decoration: none; font-size: 15px; font-weight: 500"><svg width="20" height="20"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h13v4"></path><path d="M3 7v11a2 2 0 0 0 2 2h15V9H5a2 2 0 0 1-2-2z"></path><circle cx="16" cy="14.5" r="1.2"></circle></svg><span style="flex: 1">À encaisser</span><span style="font-size: 12px; font-weight: 700; background: #B42318; color: #FFFFFF; border-radius: 10px; padding: 2px 8px">3</span></a>
+<a href="Clients.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 8px; color: #C9CDD4; text-decoration: none; font-size: 15px; font-weight: 500"><svg width="20" height="20"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20a6.5 6.5 0 0 1 13 0"></path><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"></path></svg><span>Clients</span></a>
+<a href="Stock.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 8px; color: #C9CDD4; text-decoration: none; font-size: 15px; font-weight: 500"><svg width="20" height="20"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"></path><path d="M3 7.5 12 12l9-4.5M12 12v9"></path></svg><span>Stock</span></a>
+<a href="Achats.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 8px; color: #C9CDD4; text-decoration: none; font-size: 15px; font-weight: 500"><svg width="20" height="20"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h11.2L21 7H6.2"></path><circle cx="9" cy="19.5" r="1.5"></circle><circle cx="17" cy="19.5" r="1.5"></circle></svg><span>Achats</span></a>
+<div style="flex: 1; min-height: 24px"></div>
+<a href="Parametres.dc.html" aria-current="page" style="display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 8px; background: #2A3544; color: #F2C49B; text-decoration: none; font-size: 15px; font-weight: 600"><svg width="20" height="20"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"></path><circle cx="16" cy="6" r="2"></circle><circle cx="10" cy="12" r="2"></circle><circle cx="18" cy="18" r="2"></circle></svg><span>Paramètres</span></a>
+<a href="#" style="display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 8px; color: #C9CDD4; text-decoration: none; font-size: 15px; font-weight: 500"><svg width="20" height="20"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.7M12 17h0"></path></svg><span>Aide</span></a>
+</nav>
+
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+<header style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 16px 40px; background: #FFFFFF; border-bottom: 1px solid #E4E1D8">
+<label style="flex: 1 1 280px; max-width: 520px; display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px; border: 1px solid #DAD6CC; border-radius: 10px; background: #F7F6F2; color: #5B6472; box-sizing: border-box">
+<svg width="18" height="18"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Rechercher</span>
+<input type="search" placeholder="Rechercher un client, un produit, une facture…" style="flex: 1; min-width: 0; border: 0; background: transparent; font: inherit; font-size: 15px; color: #1B2430; outline: none">
+</label>
+<div style="margin-left: auto; display: flex; align-items: center; gap: 14px">
+<button aria-label="Alertes : 4 nouvelles" style="position: relative; width: 44px; height: 44px; border-radius: 10px; border: 1px solid #E4E1D8; background: #FFFFFF; color: #1B2430; display: grid; place-items: center; cursor: pointer"><svg width="20" height="20"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9z"></path><path d="M10 20a2 2 0 0 0 4 0"></path></svg><span style="position: absolute; top: 5px; right: 5px; min-width: 18px; height: 18px; border-radius: 9px; background: #B42318; color: #FFFFFF; font-size: 11px; font-weight: 700; display: grid; place-items: center">4</span></button>
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 38px; height: 38px; border-radius: 50%; background: #A4501E; color: #FFFFFF; display: grid; place-items: center; font-weight: 700; font-size: 14px">HR</span><span style="display: flex; flex-direction: column; line-height: 1.25"><span style="font-size: 14px; font-weight: 600">Hanta R.</span><span style="font-size: 12px; color: #5B6472">Quincaillerie Ravao · Administrateur</span></span></div>
+</div>
+</header>
+
+<main style="padding: 28px 40px 56px; display: flex; flex-direction: column; gap: 22px; max-width: 1100px; box-sizing: border-box; width: 100%">
+<div>
+<h1 style="margin: 0 0 4px; font-size: 28px; font-weight: 700; letter-spacing: -0.3px">Paramètres</h1>
+<p style="margin: 0; font-size: 15px; color: #5B6472">Visible uniquement par l'administrateur.</p>
+</div>
+<nav aria-label="Sections des paramètres" style="display: flex; flex-wrap: wrap; gap: 6px">
+<a href="#entreprise" style="height: 38px; padding: 0 14px; border-radius: 19px; border: 1px solid #DAD6CC; background: #FFFFFF; color: #1B2430; font-size: 14px; display: inline-flex; align-items: center; text-decoration: none; box-sizing: border-box">Entreprise</a>
+<a href="#factures" style="height: 38px; padding: 0 14px; border-radius: 19px; border: 1px solid #DAD6CC; background: #FFFFFF; color: #1B2430; font-size: 14px; display: inline-flex; align-items: center; text-decoration: none; box-sizing: border-box">Factures et TVA</a>
+<a href="#equipe" style="height: 38px; padding: 0 14px; border-radius: 19px; border: 1px solid #DAD6CC; background: #FFFFFF; color: #1B2430; font-size: 14px; display: inline-flex; align-items: center; text-decoration: none; box-sizing: border-box">Équipe et accès</a>
+<a href="#relances" style="height: 38px; padding: 0 14px; border-radius: 19px; border: 1px solid #DAD6CC; background: #FFFFFF; color: #1B2430; font-size: 14px; display: inline-flex; align-items: center; text-decoration: none; box-sizing: border-box">Messages de relance</a>
+</nav>
+
+<section id="entreprise" aria-labelledby="h-ent" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 16px">
+<h2 id="h-ent" style="margin: 0; font-size: 18px; font-weight: 700">Entreprise</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 22px; align-items: flex-start">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px">
+<div style="width: 96px; height: 96px; border-radius: 16px; border: 1.5px dashed #CFCAC0; background: #FBFAF7; display: grid; place-items: center; font-size: 28px; font-weight: 700; color: #A4501E">QR</div>
+<button style="height: 36px; padding: 0 12px; border-radius: 8px; border: 1px solid #CFCAC0; background: #FFFFFF; color: #1B2430; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer">Changer le logo</button>
+</div>
+<div style="flex: 1 1 420px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Nom de l'entreprise<input type="text" value="Quincaillerie Ravao" style="height: 44px; padding: 0 12px; border: 1px solid #CFCAC0; border-radius: 10px; font: inherit; font-size: 15px; font-weight: 400; color: #1B2430"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Téléphone<input type="text" value="[NUMÉRO]" style="height: 44px; padding: 0 12px; border: 1px solid #CFCAC0; border-radius: 10px; font: inherit; font-size: 15px; font-weight: 400; color: #1B2430"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">NIF<input type="text" placeholder="Numéro d'identification fiscale" style="height: 44px; padding: 0 12px; border: 1px solid #CFCAC0; border-radius: 10px; font: inherit; font-size: 15px; font-weight: 400; color: #1B2430"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">STAT<input type="text" placeholder="Numéro statistique" style="height: 44px; padding: 0 12px; border: 1px solid #CFCAC0; border-radius: 10px; font: inherit; font-size: 15px; font-weight: 400; color: #1B2430"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; grid-column: 1 / -1">Adresse<input type="text" value="Analakely, Antananarivo" style="height: 44px; padding: 0 12px; border: 1px solid #CFCAC0; border-radius: 10px; font: inherit; font-size: 15px; font-weight: 400; color: #1B2430"></label>
+</div>
+</div>
+</section>
+
+<section id="factures" aria-labelledby="h-fac" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 16px">
+<h2 id="h-fac" style="margin: 0; font-size: 18px; font-weight: 700">Factures et TVA</h2>
+<div role="radiogroup" aria-label="Assujettissement à la TVA" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px">
+<label style="display: flex; gap: 12px; align-items: flex-start; padding: 16px; border: 2px solid #A4501E; border-radius: 12px; background: #FBF3EC; cursor: pointer">
+<input type="radio" name="tva" checked="" style="width: 20px; height: 20px; margin: 2px 0 0; accent-color: #A4501E">
+<span style="display: flex; flex-direction: column; gap: 4px"><b style="font-size: 15px">Non assujetti à la TVA</b><span style="font-size: 13px; color: #5B6472; line-height: 1.45">Les devis et factures n'affichent pas de TVA. Cas le plus fréquent pour les PME.</span></span>
+</label>
+<label style="display: flex; gap: 12px; align-items: flex-start; padding: 16px; border: 1px solid #CFCAC0; border-radius: 12px; cursor: pointer">
+<input type="radio" name="tva" style="width: 20px; height: 20px; margin: 2px 0 0; accent-color: #A4501E">
+<span style="display: flex; flex-direction: column; gap: 4px"><b style="font-size: 15px">Assujetti · TVA 20 %</b><span style="font-size: 13px; color: #5B6472; line-height: 1.45">Obligatoire à partir de 400 M Ar de chiffre d'affaires par an. À confirmer avec votre comptable.</span></span>
+</label>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Délai de paiement par défaut
+<sc-raw-select style="height: 44px; padding: 0 10px; border: 1px solid #CFCAC0; border-radius: 10px; font: inherit; font-size: 15px; font-weight: 400; color: #1B2430; background: #FFFFFF"><option>À réception</option><option>15 jours</option><option selected="">30 jours</option></sc-raw-select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Prochain numéro de facture<input type="text" value="F-0232" style="height: 44px; padding: 0 12px; border: 1px solid #CFCAC0; border-radius: 10px; font: inherit; font-size: 15px; font-weight: 400; color: #1B2430"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Moyens de paiement acceptés<input type="text" value="Espèces, MVola, Orange Money, Airtel Money, virement" style="height: 44px; padding: 0 12px; border: 1px solid #CFCAC0; border-radius: 10px; font: inherit; font-size: 15px; font-weight: 400; color: #1B2430"></label>
+</div>
+</section>
+
+<section id="equipe" aria-labelledby="h-eq" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 14px; padding: 22px 0 10px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 0 22px">
+<h2 id="h-eq" style="margin: 0; font-size: 18px; font-weight: 700">Équipe et accès</h2>
+<button style="height: 40px; padding: 0 14px; border: 0; border-radius: 10px; background: #A4501E; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">+ Inviter une personne</button>
+</div>
+<div style="overflow-x: auto">
+<sc-raw-table style="width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px">
+<sc-raw-thead><sc-raw-tr style="text-align: left; color: #5B6472; font-size: 13px">
+<sc-raw-th style="padding: 10px 22px; font-weight: 600">Personne</sc-raw-th>
+<sc-raw-th style="padding: 10px 8px; font-weight: 600">Rôle</sc-raw-th>
+<sc-raw-th style="padding: 10px 22px; font-weight: 600">Ce qu'elle peut faire</sc-raw-th>
+</sc-raw-tr></sc-raw-thead>
+<sc-raw-tbody>
+<sc-raw-tr style="border-top: 1px solid #EFECE5"><sc-raw-td style="padding: 14px 22px"><b style="font-size: 15px">Hanta R.</b><br><span style="color: #5B6472">Vous</span></sc-raw-td><sc-raw-td style="padding: 14px 8px"><span style="font-size: 13px; font-weight: 600; background: #1B2430; color: #FFFFFF; border-radius: 12px; padding: 4px 10px">Administrateur</span></sc-raw-td><sc-raw-td style="padding: 14px 22px; color: #4A5260">Tout, y compris les marges et les paramètres</sc-raw-td></sc-raw-tr>
+<sc-raw-tr style="border-top: 1px solid #EFECE5"><sc-raw-td style="padding: 14px 22px"><b style="font-size: 15px">Toky</b><br><span style="color: #5B6472">Actif</span></sc-raw-td><sc-raw-td style="padding: 14px 8px"><sc-raw-select aria-label="Rôle de Toky" style="height: 38px; padding: 0 8px; border: 1px solid #CFCAC0; border-radius: 8px; font: inherit; font-size: 14px; color: #1B2430; background: #FFFFFF"><option selected="">Commercial</option><option>Magasinier</option><option>Gestionnaire</option><option>Administrateur</option></sc-raw-select></sc-raw-td><sc-raw-td style="padding: 14px 22px; color: #4A5260">Ses clients, devis et factures. Ne voit pas les prix d'achat ni les marges.</sc-raw-td></sc-raw-tr>
+<sc-raw-tr style="border-top: 1px solid #EFECE5"><sc-raw-td style="padding: 14px 22px"><b style="font-size: 15px">Faly A.</b><br><span style="color: #5B6472">Actif</span></sc-raw-td><sc-raw-td style="padding: 14px 8px"><sc-raw-select aria-label="Rôle de Faly" style="height: 38px; padding: 0 8px; border: 1px solid #CFCAC0; border-radius: 8px; font: inherit; font-size: 14px; color: #1B2430; background: #FFFFFF"><option>Commercial</option><option selected="">Magasinier</option><option>Gestionnaire</option><option>Administrateur</option></sc-raw-select></sc-raw-td><sc-raw-td style="padding: 14px 22px; color: #4A5260">Stock, réceptions, inventaires, livraisons. Ne voit pas les montants de vente.</sc-raw-td></sc-raw-tr>
+<sc-raw-tr style="border-top: 1px solid #EFECE5"><sc-raw-td style="padding: 14px 22px"><b style="font-size: 15px">Lova</b><br><span style="color: #7A4E0E; font-weight: 600">Invitation envoyée</span></sc-raw-td><sc-raw-td style="padding: 14px 8px"><sc-raw-select aria-label="Rôle de Lova" style="height: 38px; padding: 0 8px; border: 1px solid #CFCAC0; border-radius: 8px; font: inherit; font-size: 14px; color: #1B2430; background: #FFFFFF"><option>Commercial</option><option>Magasinier</option><option selected="">Gestionnaire</option><option>Administrateur</option></sc-raw-select></sc-raw-td><sc-raw-td style="padding: 14px 22px; color: #4A5260">Factures, paiements, relances et achats.</sc-raw-td></sc-raw-tr>
+</sc-raw-tbody>
+</sc-raw-table>
+</div>
+</section>
+
+<section id="relances" aria-labelledby="h-rel" style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 id="h-rel" style="margin: 0; font-size: 18px; font-weight: 700">Messages de relance</h2>
+<p style="margin: 0; font-size: 14px; color: #5B6472">Proposés quand vous cliquez sur « Relancer ». Les mots entre accolades sont remplis automatiquement.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 14px 16px; border: 1px solid #E4E1D8; border-radius: 12px">
+<span style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 2px"><b style="font-size: 15px">Rappel aimable</b><span style="font-size: 13px; color: #5B6472">Suggéré dès le 1er jour de retard</span></span>
+<button style="height: 38px; padding: 0 14px; border-radius: 10px; border: 1px solid #CFCAC0; background: #FFFFFF; color: #1B2430; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Modifier</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 14px 16px; border: 1px solid #E4E1D8; border-radius: 12px">
+<span style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 2px"><b style="font-size: 15px">Deuxième rappel</b><span style="font-size: 13px; color: #5B6472">Suggéré après 15 jours de retard</span></span>
+<button style="height: 38px; padding: 0 14px; border-radius: 10px; border: 1px solid #CFCAC0; background: #FFFFFF; color: #1B2430; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Modifier</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 14px 16px; border: 1px solid #E4E1D8; border-radius: 12px">
+<span style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 2px"><b style="font-size: 15px">Dernier rappel avant arrêt des livraisons</b><span style="font-size: 13px; color: #5B6472">Suggéré après 30 jours de retard</span></span>
+<button style="height: 38px; padding: 0 14px; border-radius: 10px; border: 1px solid #CFCAC0; background: #FFFFFF; color: #1B2430; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Modifier</button>
+</div>
+<div style="padding: 14px 16px; border-radius: 12px; background: #FBFAF7; font-size: 14px; line-height: 1.55; color: #4A5260; white-space: pre-line">Aperçu : Bonjour {client}, sauf erreur de notre part, la facture {numéro} de {montant} est arrivée à échéance le {date}. Merci et bonne journée, {entreprise}</div>
+</section>
+
+<div style="display: flex; justify-content: flex-end; gap: 10px">
+<button style="height: 48px; padding: 0 18px; border-radius: 12px; border: 1px solid #CFCAC0; background: #FFFFFF; color: #1B2430; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer">Annuler</button>
+<button style="height: 48px; padding: 0 22px; border: 0; border-radius: 12px; background: #A4501E; color: #FFFFFF; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer">Enregistrer</button>
+</div>
+</main>
+</div>
+</div>
+</x-dc>
+
+
+
+</body></html>

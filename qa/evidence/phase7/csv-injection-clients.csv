@@ -1,0 +1,2 @@
+﻿Client;Type;Téléphone;Ville;Commercial;Encours (Ar);Dont en retard (Ar);Plafond d’encours;Statut
+QA-XSS <img src=x onerror=alert(1)>;Entreprise;034 00 100 25;'=1+1;QA-Commercial A;0;0;;Actif

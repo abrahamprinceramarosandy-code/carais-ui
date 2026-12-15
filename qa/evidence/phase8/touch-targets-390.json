@@ -1,0 +1,63 @@
+{
+ "/": [
+  "a «Aller au contenu» 32×24",
+  "a «Relancer : Relancer Rakoto Tes» 244×24"
+ ],
+ "/clients": [
+  "a «Aller au contenu» 32×24",
+  "button «Doivent de l’argent» 154×36",
+  "button «En retard de paiement» 178×36",
+  "button «Plafond dépassé» 139×36",
+  "button «Filtres» 94×38",
+  "button «Page précédente» 44×38",
+  "button «Page suivante» 44×38"
+ ],
+ "/stock": [
+  "a «Aller au contenu» 32×24",
+  "button «Tous (34)» 114×36",
+  "button «À commander (13)» 151×36",
+  "button «Rupture (7)» 104×36",
+  "button «Dormants (0)» 118×36",
+  "button «Filtres» 94×38",
+  "button «Ajuster le stock de Ciment 50 » 103×38",
+  "button «Ajuster le stock de Eau minéra» 103×38",
+  "button «Ajuster le stock de Fer à béto» 103×38",
+  "button «Ajuster le stock de Produit A » 103×38",
+  "button «Ajuster le stock de Produit B » 103×38",
+  "button «Ajuster le stock de Produit C » 103×38",
+  "button «Ajuster le stock de Produit dé» 103×38",
+  "button «Ajuster le stock de Produit dr» 103×38",
+  "button «Ajuster le stock de Produit en» 103×38",
+  "button «Ajuster le stock de QA-Produit» 103×38",
+  "button «Ajuster le stock de QA-Produit» 103×38",
+  "button «Ajuster le stock de QA-Produit» 103×38",
+  "button «Ajuster le stock de QA-Produit» 103×38",
+  "button «Ajuster le stock de QA-Produit» 103×38",
+  "button «Ajuster le stock de QA-Produit» 103×38",
+  "button «Ajuster le stock de QA-Produit» 103×38",
+  "button «Ajuster le stock de QA-Produit» 103×38",
+  "button «Ajuster le stock de QA-Produit» 103×38",
+  "button «Ajuster le stock de QA-Produit» 103×38",
+  "button «Ajuster le stock de QA-Produit» 103×38",
+  "button «Page précédente» 44×38",
+  "button «Page suivante» 44×38"
+ ],
+ "/ventes/factures": [
+  "a «Aller au contenu» 32×24",
+  "button «Page précédente» 44×38",
+  "button «Page suivante» 44×38"
+ ],
+ "/a-encaisser": [
+  "a «Aller au contenu» 32×24"
+ ],
+ "/ventes/devis/nouveau": [
+  "a «Aller au contenu» 32×24",
+  "input «» 322×42",
+  "input «» 322×42",
+  "input «» 322×42",
+  "input «» 322×42"
+ ],
+ "/clients/01a18697-26e2-7082-ab9a-7a908e69ab01": [
+  "a «Aller au contenu» 32×24"
+ ]
+}

@@ -1,0 +1,736 @@
+{
+  "title": "Ventes",
+  "description": "Devis, commandes, livraisons et factures. Chaque document propose l’étape suivante.",
+  "nav": {
+    "label": "Documents de vente",
+    "quotes": "Devis",
+    "orders": "Commandes",
+    "deliveries": "Livraisons",
+    "invoices": "Factures",
+    "payments": "Paiements"
+  },
+  "list": {
+    "title": "Devis",
+    "caption": "Liste des devis",
+    "new": "Nouveau devis",
+    "error": "Impossible de charger les devis.",
+    "empty": {
+      "title": "Aucun devis pour l’instant",
+      "description": "Préparez un devis en quelques lignes : il deviendra une commande quand le client acceptera.",
+      "action": "Créer un devis"
+    },
+    "noResults": {
+      "title": "Aucun devis ne correspond",
+      "description": "Modifiez la recherche ou les filtres."
+    },
+    "columns": {
+      "number": "Devis",
+      "customer": "Client",
+      "salesRep": "Commercial",
+      "validUntil": "Valable jusqu’au",
+      "total": "Montant",
+      "status": "État"
+    },
+    "issuedOn": "Du {{date}}",
+    "rowLabel": "Devis {{number}}, {{customer}}",
+    "filters": {
+      "label": "Filtres des devis",
+      "search": "Rechercher un devis",
+      "searchPlaceholder": "N° ou client",
+      "status": "État",
+      "allStatuses": "Tous les états",
+      "salesRep": "Commercial",
+      "allSalesReps": "Tous les commerciaux",
+      "from": "Du",
+      "to": "Au",
+      "clear": "Effacer les filtres",
+      "statuses": {
+        "DRAFT": "Brouillons",
+        "SENT": "Envoyés",
+        "EXPIRED": "Expirés",
+        "ACCEPTED": "Acceptés",
+        "REFUSED": "Refusés",
+        "CONVERTED": "Transformés en commande",
+        "CANCELLED": "Annulés"
+      },
+      "more": "Filtres",
+      "moreCount": "Filtres ({{count}})",
+      "all": "Tous"
+    },
+    "totals_one": "Sélection : {{count}} devis · {{total}}",
+    "totals_other": "Sélection : {{count}} devis · {{total}}",
+    "totalsHint": "Toutes les pages, hors brouillons et devis annulés."
+  },
+  "detail": {
+    "back": "Devis",
+    "title": "Devis {{number}}",
+    "error": "Impossible de charger le devis.",
+    "notFound": {
+      "title": "Devis introuvable",
+      "description": "Ce devis n’existe pas ou a été supprimé.",
+      "back": "Retour aux devis"
+    },
+    "customer": "Client",
+    "issueDate": "Date du devis",
+    "validUntil": "Valable jusqu’au",
+    "salesRep": "Commercial",
+    "noSalesRep": "Aucun",
+    "customerReference": "Référence client",
+    "chain": {
+      "label": "Étapes du document",
+      "quote": "Devis {{number}}",
+      "order": "Commande {{number}}"
+    },
+    "expired": "La date de validité est passée : vérifiez les prix avec le client avant de l’accepter.",
+    "refusedReason": "Motif du refus : {{reason}}",
+    "cancelledReason": "Motif de l’annulation : {{reason}}",
+    "converted": "Ce devis est devenu la commande {{number}}.",
+    "openOrder": "Voir la commande",
+    "notes": "Note pour le client",
+    "terms": "Conditions",
+    "termsDefault": "Conditions générales de l’entreprise (Paramètres).",
+    "lines": {
+      "title": "Articles",
+      "caption": "Lignes du devis",
+      "description": "Désignation",
+      "quantity": "Quantité",
+      "unitPrice": "Prix unitaire",
+      "discount": "Remise",
+      "vat": "TVA",
+      "total": "Total",
+      "free": "Ligne libre",
+      "summary": "{{quantity}} × {{price}}",
+      "discountValue": "Remise : {{value}}",
+      "vatValue": "TVA : {{value}}",
+      "unitPrice_vat": "Prix unitaire HT",
+      "total_vat": "Total HT"
+    },
+    "activity": {
+      "title": "Historique",
+      "created": "Devis créé",
+      "updated": "Devis modifié",
+      "converted": "Transformé en commande {{number}}",
+      "statusChanged": "Passé à « {{status}} »",
+      "other": "Action enregistrée",
+      "cancelled": "Devis annulé"
+    }
+  },
+  "totals": {
+    "title": "Récapitulatif",
+    "subtotal": "Sous-total",
+    "discount": "Remise",
+    "discountPercent": "Remise ({{value}})",
+    "vat": "TVA",
+    "vatNotApplicable": "Non applicable",
+    "vatPending": "Calculée à l’enregistrement",
+    "total": "Total",
+    "inWords": "Arrêté à la somme de : {{words}}",
+    "preview": "Aperçu : les montants définitifs sont calculés à l’enregistrement.",
+    "discountAmount": "− {{amount}}",
+    "subtotal_vat": "Sous-total HT",
+    "total_vat": "Total TTC"
+  },
+  "actions": {
+    "label": "Autres actions",
+    "edit": "Modifier",
+    "send": "Marquer comme envoyé",
+    "accept": "Le client accepte",
+    "refuse": "Le client refuse",
+    "cancel": "Annuler le devis",
+    "convert": "Transformer en commande",
+    "duplicate": "Dupliquer",
+    "pdfPreview": "Aperçu PDF",
+    "pdfDownload": "Télécharger le PDF",
+    "share": "Partager le PDF",
+    "sent": "Devis {{number}} marqué comme envoyé.",
+    "accepted": "Devis {{number}} accepté.",
+    "refused": "Devis {{number}} refusé.",
+    "cancelled": "Devis {{number}} annulé.",
+    "duplicated": "Nouveau devis {{number}} créé en brouillon.",
+    "convertedToast": "Commande {{number}} créée.",
+    "shareText": "Devis {{number}} – {{company}}",
+    "sendHint": "Téléchargez ou partagez le PDF avec le client, puis marquez le devis comme envoyé.",
+    "confirm": {
+      "sendTitle": "Marquer le devis {{number}} comme envoyé ?",
+      "sendMessage": "Il ne sera plus modifiable. Pour le corriger ensuite, dupliquez-le.",
+      "sendConfirm": "Marquer comme envoyé",
+      "acceptTitle": "Le client accepte le devis {{number}} ?",
+      "acceptMessage": "Vous pourrez ensuite le transformer en commande.",
+      "acceptConfirm": "Le client accepte",
+      "refuseTitle": "Le client refuse le devis {{number}} ?",
+      "refuseMessage": "Le motif aide à suivre les devis perdus (prix, délai, concurrence…).",
+      "refuseConfirm": "Le client refuse",
+      "cancelTitle": "Annuler le devis {{number}} ?",
+      "cancelMessage": "Le devis garde son numéro et reste consultable. Cette action est définitive.",
+      "cancelConfirm": "Annuler le devis",
+      "convertTitle": "Transformer le devis {{number}} en commande ?",
+      "convertMessage": "Les lignes et les prix sont repris dans une nouvelle commande, datée d’aujourd’hui.",
+      "convertConfirm": "Créer la commande"
+    }
+  },
+  "editor": {
+    "notEditable": {
+      "title": "Ce devis n’est plus modifiable",
+      "description": "Seul un devis en brouillon se modifie. Dupliquez-le pour en préparer une nouvelle version.",
+      "back": "Retour au devis"
+    },
+    "locked": {
+      "title": "Ce document n’est plus modifiable",
+      "back": "Retour au document"
+    },
+    "sections": {
+      "customer": "1. Client",
+      "lines": "2. Articles",
+      "options": "3. Options"
+    },
+    "customer": {
+      "label": "Client",
+      "search": "Rechercher un client",
+      "searchPlaceholder": "Nom, téléphone ou NIF",
+      "change": "Changer",
+      "noResults": "Aucun client actif ne correspond.",
+      "error": "Impossible de charger les clients.",
+      "balance": "Reste à payer : {{amount}}",
+      "pick": "Choisir {{name}}",
+      "createHint": "Client absent de la liste ?",
+      "createLink": "Créer un client",
+      "cancelChange": "Garder ce client"
+    },
+    "validUntil": "Valable jusqu’au",
+    "validUntilHint": "Par défaut : 30 jours après la date du devis.",
+    "salesRep": "Commercial",
+    "salesRepDefault": "Commercial du client",
+    "customerReference": "Référence client",
+    "customerReferencePlaceholder": "Ex. demande du 12 octobre",
+    "lines": {
+      "empty": "Ajoutez un premier article.",
+      "addProduct": "Ajouter un article",
+      "addFree": "Ligne libre",
+      "productSearch": "Rechercher un article",
+      "productSearchPlaceholder": "Nom, référence ou code-barres",
+      "productTitle": "Ajouter un article",
+      "noProducts": "Aucun article actif ne correspond.",
+      "productsError": "Impossible de charger les articles.",
+      "pickProduct": "Ajouter {{name}}, {{price}}, {{stock}} en stock",
+      "line": "Ligne {{number}}",
+      "description": "Désignation",
+      "descriptionFreePlaceholder": "Ex. Transport, pose, service…",
+      "quantity": "Quantité",
+      "unit": "Unité",
+      "unitPrice": "Prix unitaire",
+      "discountType": "Type de remise",
+      "noDiscount": "Sans remise",
+      "discountPercent": "En %",
+      "discountAmount": "En montant",
+      "discount": "Remise",
+      "vatRate": "TVA (%)",
+      "vatDefault": "Par défaut",
+      "total": "Total",
+      "stock": "En stock : {{quantity}}",
+      "freeLine": "Ligne libre",
+      "moveUp": "Monter la ligne {{number}}",
+      "moveDown": "Descendre la ligne {{number}}",
+      "remove": "Retirer la ligne {{number}}",
+      "percentUnit": "%",
+      "unitPrice_vat": "Prix unitaire HT",
+      "total_vat": "Total HT"
+    },
+    "globalDiscount": "Remise globale",
+    "notes": "Note pour le client",
+    "notesPlaceholder": "Ex. livraison possible sous 48 h",
+    "terms": "Conditions",
+    "termsHint": "Vide : les conditions générales de l’entreprise figurent sur le PDF.",
+    "vatNotSubject": "Votre entreprise n’est pas assujettie à la TVA : le document n’affiche pas de TVA. Modifiable dans Paramètres.",
+    "submitEdit": "Enregistrer les modifications",
+    "cancel": "Annuler",
+    "globalDiscountValue": "Valeur de la remise globale",
+    "salesRepNone": "Aucun commercial",
+    "kinds": {
+      "quote": {
+        "createTitle": "Nouveau devis",
+        "editTitle": "Modifier le devis {{number}}",
+        "issueDate": "Date du devis",
+        "submitCreate": "Enregistrer le devis",
+        "numberHint": "Le devis reçoit son numéro à l’enregistrement, en brouillon.",
+        "created": "Devis {{number}} enregistré en brouillon.",
+        "updated": "Devis {{number}} enregistré.",
+        "stockLow": "Stock insuffisant (disponible : {{quantity}}). Le devis reste possible."
+      },
+      "order": {
+        "createTitle": "Nouvelle commande",
+        "editTitle": "Modifier la commande {{number}}",
+        "issueDate": "Date de la commande",
+        "submitCreate": "Enregistrer la commande",
+        "numberHint": "La commande reçoit son numéro à l’enregistrement.",
+        "created": "Commande {{number}} enregistrée.",
+        "updated": "Commande {{number}} enregistrée.",
+        "stockLow": "Stock insuffisant (disponible : {{quantity}}). La commande reste possible : la livraison attendra le stock."
+      },
+      "invoice": {
+        "createTitle": "Nouvelle facture",
+        "editTitle": "Modifier la facture en brouillon",
+        "issueDate": "Date de la facture",
+        "submitCreate": "Enregistrer le brouillon",
+        "numberHint": "La facture reçoit son numéro définitif à la validation. Facture directe : le stock sort à la validation.",
+        "created": "Brouillon de facture enregistré.",
+        "updated": "Brouillon de facture enregistré.",
+        "stockLow": "Stock insuffisant (disponible : {{quantity}}). La validation sera refusée tant que le stock manque."
+      }
+    },
+    "due": {
+      "legend": "Le client paie",
+      "term": "{{label}} · {{date}}",
+      "date": "Échéance",
+      "defaultHint": "Vide : selon la condition du client ({{label}}), le {{date}}.",
+      "defaultHintUnknown": "Vide : selon la condition de paiement du client."
+    }
+  },
+  "order": {
+    "back": "Ventes",
+    "title": "Commande {{number}}",
+    "error": "Impossible de charger la commande.",
+    "notFound": {
+      "title": "Commande introuvable",
+      "description": "Cette commande n’existe pas ou a été supprimée.",
+      "back": "Retour aux ventes"
+    },
+    "orderDate": "Date de la commande",
+    "cancelledReason": "Motif de l’annulation : {{reason}}",
+    "lines": {
+      "caption": "Lignes de la commande",
+      "ordered": "Commandé",
+      "delivered": "Livré",
+      "remaining": "Reste à livrer"
+    },
+    "activity": {
+      "created": "Commande créée",
+      "createdFromQuote": "Commande créée depuis le devis {{number}}",
+      "cancelled": "Commande annulée",
+      "updated": "Commande modifiée",
+      "delivered": "Livraison {{number}} validée : {{status}}"
+    }
+  },
+  "validation": {
+    "customerRequired": "Choisissez un client.",
+    "dateRequired": "Indiquez la date.",
+    "validUntilBeforeIssue": "La date de validité ne peut pas précéder la date du devis.",
+    "linesRequired": "Ajoutez au moins un article.",
+    "descriptionRequired": "Saisissez la désignation de la ligne.",
+    "quantity": "Saisissez une quantité positive (3 décimales au plus).",
+    "unitPriceRequired": "Indiquez le prix unitaire.",
+    "percent": "Saisissez un pourcentage entre 0 et 100.",
+    "amount": "Saisissez un montant valide.",
+    "discountAboveLine": "La remise dépasse le montant de la ligne.",
+    "vatRate": "Saisissez un taux entre 0 et 100.",
+    "discountAboveSubtotal": "La remise globale dépasse le sous-total.",
+    "dueBeforeIssue": "L’échéance ne peut pas précéder la date de la facture."
+  },
+  "quickCustomer": {
+    "title": "Nouveau client",
+    "description": "L’essentiel pour établir le devis. Adresse, NIF et conditions de paiement se complètent ensuite dans la fiche client.",
+    "type": "Type de client",
+    "types": {
+      "COMPANY": "Entreprise",
+      "INDIVIDUAL": "Particulier"
+    },
+    "name": "Nom du client",
+    "phone": "Téléphone",
+    "phonePlaceholder": "034 12 345 67",
+    "city": "Ville (facultatif)",
+    "hint": "Le commercial et la condition de paiement par défaut sont attribués automatiquement.",
+    "cancel": "Annuler",
+    "submit": "Créer et choisir",
+    "created": "Client « {{name}} » créé.",
+    "duplicates": {
+      "title": "Un client semblable existe déjà",
+      "choose": "Choisir",
+      "chooseNamed": "Choisir « {{name}} »",
+      "edit": "Corriger la saisie",
+      "confirm": "Créer quand même"
+    },
+    "validation": {
+      "nameRequired": "Saisissez le nom du client.",
+      "phoneRequired": "Saisissez un numéro de téléphone.",
+      "phoneFormat": "Numéro de téléphone invalide (ex. 034 12 345 67)."
+    }
+  },
+  "lists": {
+    "filters": {
+      "label": "Filtres",
+      "status": "État",
+      "allStatuses": "Tous les états",
+      "salesRep": "Commercial",
+      "allSalesReps": "Tous les commerciaux",
+      "from": "Du",
+      "to": "Au",
+      "clear": "Effacer les filtres",
+      "more": "Filtres",
+      "moreCount": "Filtres ({{count}})",
+      "all": "Tous"
+    }
+  },
+  "orders": {
+    "list": {
+      "title": "Commandes",
+      "caption": "Liste des commandes",
+      "new": "Nouvelle commande",
+      "error": "Impossible de charger les commandes.",
+      "search": "Rechercher une commande",
+      "searchPlaceholder": "N° ou client",
+      "empty": {
+        "title": "Aucune commande pour l’instant",
+        "description": "Une commande naît d’un devis accepté, ou directement pour une vente sans devis.",
+        "action": "Créer une commande"
+      },
+      "columns": {
+        "number": "Commande",
+        "customer": "Client",
+        "salesRep": "Commercial",
+        "total": "Montant",
+        "status": "État"
+      },
+      "orderedOn": "Du {{date}}",
+      "fromQuote": "Devis {{number}}",
+      "rowLabel": "Commande {{number}}, {{customer}}",
+      "statuses": {
+        "CONFIRMED": "Confirmées",
+        "PARTIALLY_DELIVERED": "Partiellement livrées",
+        "DELIVERED": "Livrées",
+        "CANCELLED": "Annulées"
+      },
+      "totals_one": "Sélection : {{count}} commande · {{total}}",
+      "totals_other": "Sélection : {{count}} commandes · {{total}}",
+      "totalsHint": "Toutes les pages, hors commandes annulées."
+    },
+    "actions": {
+      "label": "Autres actions",
+      "edit": "Modifier",
+      "deliver": "Préparer la livraison",
+      "invoice": "Facturer",
+      "cancel": "Annuler la commande",
+      "openInvoice": "Voir la facture",
+      "invoiced": "Brouillon de facture créé.",
+      "cancelled": "Commande {{number}} annulée.",
+      "confirm": {
+        "invoiceTitle": "Facturer la commande {{number}} ?",
+        "invoiceMessage": "Un brouillon de facture reprend les lignes et les prix ; l’échéance suit la condition de paiement du client.",
+        "invoiceConfirm": "Créer la facture",
+        "cancelTitle": "Annuler la commande {{number}} ?",
+        "cancelMessage": "La commande reste consultable. Si elle vient d’un devis, celui-ci redevient « Accepté ». Cette action est définitive.",
+        "cancelConfirm": "Annuler la commande"
+      },
+      "pdfDownload": "Télécharger le PDF",
+      "share": "Partager le PDF",
+      "shareText": "Commande {{number}} – {{company}}"
+    },
+    "detail": {
+      "invoice": "Facture",
+      "invoiceDraft": "Facture en brouillon",
+      "noInvoice": "Pas encore facturée",
+      "deliveries": "Livraisons",
+      "noDeliveries": "Aucune livraison pour l’instant.",
+      "deliveryRow": "{{number}} du {{date}}",
+      "lockedByDelivery": "Une livraison est préparée : la commande ne se modifie plus.",
+      "warehouseHint": "Les montants ne sont pas affichés pour votre rôle."
+    },
+    "deliver": {
+      "title": "Préparer la livraison",
+      "subtitle": "Commande {{number}} · {{customer}}",
+      "back": "Commande {{number}}",
+      "caption": "Quantités à livrer",
+      "product": "Article",
+      "ordered": "Commandé",
+      "toDeliver": "À préparer",
+      "quantity": "Quantité livrée",
+      "quantityFor": "Quantité livrée pour {{name}}",
+      "stock": "En stock : {{quantity}}",
+      "stockLow": "Stock insuffisant ({{quantity}}) : la validation sera refusée.",
+      "date": "Date de livraison",
+      "notes": "Note (facultatif)",
+      "notesPlaceholder": "Ex. livrer au dépôt de Tanjombato",
+      "all": "Tout livrer",
+      "none": "Rien",
+      "submit": "Préparer le bon de livraison",
+      "cancel": "Annuler",
+      "nothing": "Indiquez au moins une quantité à livrer.",
+      "over": "Au plus {{max}}.",
+      "invalid": "Quantité invalide.",
+      "created": "Bon de livraison {{number}} préparé.",
+      "hint": "Le stock sort à la validation du bon de livraison, une fois la marchandise remise.",
+      "nothingLeft": "Tout est déjà préparé ou livré."
+    }
+  },
+  "deliveries": {
+    "list": {
+      "title": "Livraisons",
+      "caption": "Liste des bons de livraison",
+      "error": "Impossible de charger les bons de livraison.",
+      "search": "Rechercher un bon de livraison",
+      "searchPlaceholder": "N° du BL, de la commande ou client",
+      "empty": {
+        "title": "Aucun bon de livraison",
+        "description": "Un bon de livraison se prépare depuis une commande, avec les quantités remises au client."
+      },
+      "columns": {
+        "number": "Bon de livraison",
+        "customer": "Client",
+        "order": "Commande",
+        "lines": "Articles",
+        "status": "État"
+      },
+      "deliveryOn": "Du {{date}}",
+      "lineCount_one": "{{count}} article",
+      "lineCount_other": "{{count}} articles",
+      "noOrder": "Sans commande",
+      "rowLabel": "Bon de livraison {{number}}, {{customer}}",
+      "statuses": {
+        "PREPARED": "Préparés",
+        "DELIVERED": "Livrés",
+        "CANCELLED": "Annulés"
+      }
+    },
+    "detail": {
+      "back": "Livraisons",
+      "title": "Bon de livraison {{number}}",
+      "error": "Impossible de charger le bon de livraison.",
+      "notFound": {
+        "title": "Bon de livraison introuvable",
+        "description": "Ce bon de livraison n’existe pas.",
+        "back": "Retour aux livraisons"
+      },
+      "customer": "Client",
+      "order": "Commande",
+      "deliveryDate": "Date de livraison",
+      "deliveredAt": "Livré le",
+      "validatedBy": "Validé par",
+      "lines": {
+        "title": "Articles",
+        "caption": "Articles livrés",
+        "description": "Désignation",
+        "quantity": "Quantité",
+        "stock": "En stock"
+      },
+      "stockLow": "Stock insuffisant pour au moins un article : la validation sera refusée.",
+      "cancelledReason": "Motif de l’annulation : {{reason}}",
+      "notes": "Note",
+      "signature": "Le PDF comporte l’emplacement de signature du client."
+    },
+    "actions": {
+      "label": "Autres actions",
+      "validate": "Valider la livraison",
+      "edit": "Modifier les quantités",
+      "cancel": "Annuler le bon",
+      "pdfPreview": "Aperçu PDF",
+      "pdfDownload": "Télécharger le PDF",
+      "share": "Partager le PDF",
+      "shareText": "Bon de livraison {{number}} – {{company}}",
+      "validated": "Livraison {{number}} validée : le stock est mis à jour.",
+      "cancelled": "Bon de livraison {{number}} annulé.",
+      "saved": "Quantités enregistrées.",
+      "confirm": {
+        "validateTitle": "Valider la livraison {{number}} ?",
+        "validateMessage": "Le stock des articles diminue. Un bon livré ne se modifie plus et ne s’annule plus.",
+        "validateConfirm": "Valider la livraison",
+        "cancelTitle": "Annuler le bon de livraison {{number}} ?",
+        "cancelMessage": "Les quantités préparées redeviennent à livrer sur la commande. Cette action est définitive.",
+        "cancelConfirm": "Annuler le bon"
+      }
+    },
+    "edit": {
+      "title": "Modifier le bon de livraison {{number}}",
+      "submit": "Enregistrer les quantités"
+    },
+    "activity": {
+      "created": "Bon de livraison préparé",
+      "createdFromInvoice": "Créé automatiquement avec la facture {{number}}",
+      "updated": "Quantités modifiées",
+      "validated": "Livraison validée : stock mis à jour",
+      "cancelled": "Bon de livraison annulé"
+    }
+  },
+  "invoices": {
+    "list": {
+      "title": "Factures",
+      "caption": "Liste des factures",
+      "new": "Nouvelle facture",
+      "error": "Impossible de charger les factures.",
+      "search": "Rechercher une facture",
+      "searchPlaceholder": "N°, référence client ou client",
+      "empty": {
+        "title": "Aucune facture pour l’instant",
+        "description": "Facturez une commande livrée, ou faites une facture directe pour une vente au comptoir.",
+        "action": "Créer une facture"
+      },
+      "columns": {
+        "number": "Facture",
+        "customer": "Client",
+        "salesRep": "Commercial",
+        "dueDate": "Échéance",
+        "total": "Montant",
+        "balance": "Reste dû",
+        "status": "État"
+      },
+      "draft": "Brouillon",
+      "issuedOn": "Du {{date}}",
+      "dueOn": "Échéance {{date}}",
+      "overdueDays_one": "{{count}} jour de retard",
+      "overdueDays_other": "{{count}} jours de retard",
+      "rowLabel": "Facture {{number}}, {{customer}}",
+      "totals": "Sélection : {{total}} facturés · {{balance}} à encaisser",
+      "totalsHint": "Toutes les pages, hors brouillons et factures annulées.",
+      "statuses": {
+        "DRAFT": "Brouillons",
+        "ISSUED": "Émises",
+        "PARTIALLY_PAID": "Partiellement payées",
+        "PAID": "Payées",
+        "OVERDUE": "En retard",
+        "CANCELLED": "Annulées",
+        "UPCOMING": "À venir"
+      }
+    },
+    "detail": {
+      "back": "Factures",
+      "title": "Facture {{number}}",
+      "draftTitle": "Facture en brouillon",
+      "error": "Impossible de charger la facture.",
+      "notFound": {
+        "title": "Facture introuvable",
+        "description": "Cette facture n’existe pas ou a été supprimée.",
+        "back": "Retour aux factures"
+      },
+      "customer": "Client",
+      "issueDate": "Date de la facture",
+      "dueDate": "Échéance",
+      "salesRep": "Commercial",
+      "customerReference": "Référence client",
+      "draftHint": "Brouillon : la facture reçoit son numéro définitif à la validation et ne se modifie plus ensuite.",
+      "overdue_one": "Échue depuis {{count}} jour : reste {{amount}} à encaisser.",
+      "overdue_other": "Échue depuis {{count}} jours : reste {{amount}} à encaisser.",
+      "cancelledReason": "Motif de l’annulation : {{reason}}",
+      "paid": "Payée le {{date}}.",
+      "balance": {
+        "title": "Paiements",
+        "paid": "Déjà payé",
+        "due": "Reste à payer",
+        "none": "Aucun paiement pour l’instant.",
+        "cancelled": "Annulé",
+        "by": "{{method}} · {{date}}",
+        "reference": "Réf. {{reference}}"
+      },
+      "deliveries": "Livraisons"
+    },
+    "actions": {
+      "label": "Autres actions",
+      "edit": "Modifier",
+      "validate": "Valider la facture",
+      "pay": "Encaisser",
+      "remove": "Supprimer le brouillon",
+      "cancel": "Annuler la facture",
+      "pdfPreview": "Aperçu PDF",
+      "pdfDownload": "Télécharger le PDF",
+      "share": "Partager le PDF",
+      "shareText": "Facture {{number}} – {{company}}",
+      "validated": "Facture {{number}} validée.",
+      "removed": "Brouillon de facture supprimé.",
+      "cancelled": "Facture {{number}} annulée.",
+      "cancelPayment": "Annuler ce paiement",
+      "cancelPaymentShort": "Annuler",
+      "paymentCancelled": "Paiement annulé.",
+      "confirm": {
+        "validateTitle": "Valider cette facture ?",
+        "validateMessage": "Elle reçoit son numéro définitif et ne se modifie plus. Facture directe : le stock des articles sort maintenant.",
+        "validateConfirm": "Valider la facture",
+        "removeTitle": "Supprimer ce brouillon de facture ?",
+        "removeMessage": "Le brouillon disparaît ; rien n’a été enregistré dans le stock ni dans l’encours du client.",
+        "removeConfirm": "Supprimer le brouillon",
+        "cancelTitle": "Annuler la facture {{number}} ?",
+        "cancelMessage": "La facture reste consultable avec son numéro ; le stock des articles est remis. Pour corriger, créez ensuite une nouvelle facture.",
+        "cancelConfirm": "Annuler la facture",
+        "cancelPaymentTitle": "Annuler le paiement de {{amount}} ?",
+        "cancelPaymentMessage": "Le reste à payer de la facture augmente d’autant. Cette action est définitive.",
+        "cancelPaymentConfirm": "Annuler le paiement"
+      }
+    },
+    "activity": {
+      "created": "Facture créée en brouillon",
+      "createdFromOrder": "Facture créée depuis la commande {{number}}",
+      "updated": "Brouillon modifié",
+      "validated": "Facture validée : numéro {{number}}",
+      "cancelled": "Facture annulée",
+      "paymentRecorded": "Paiement enregistré : {{amount}}",
+      "paymentCancelled": "Paiement annulé : {{amount}}",
+      "reminderSent": "Relance envoyée par WhatsApp",
+      "reminderCopied": "Relance copiée pour envoi",
+      "paid": "Facture payée"
+    }
+  },
+  "payments": {
+    "list": {
+      "title": "Paiements",
+      "caption": "Liste des paiements",
+      "error": "Impossible de charger les paiements.",
+      "search": "Rechercher un paiement",
+      "searchPlaceholder": "Référence, n° de facture ou client",
+      "empty": {
+        "title": "Aucun paiement enregistré",
+        "description": "Les paiements s’enregistrent depuis une facture validée, avec « Encaisser »."
+      },
+      "columns": {
+        "date": "Date",
+        "invoice": "Facture",
+        "customer": "Client",
+        "method": "Mode",
+        "amount": "Montant",
+        "status": "État"
+      },
+      "method": "Mode de paiement",
+      "allMethods": "Tous les modes",
+      "total": "Total encaissé sur la sélection : {{amount}}",
+      "totalHint": "Toutes les pages, paiements annulés exclus.",
+      "rowLabel": "Paiement de {{amount}}, facture {{number}}"
+    },
+    "record": {
+      "title": "Encaisser un paiement",
+      "back": "Facture {{number}}",
+      "summary": "Facture {{number}} · reste {{amount}}",
+      "amount": "Montant reçu",
+      "all": "Tout payer",
+      "part": "Une partie",
+      "method": "Payé par",
+      "referenceMobile": "Référence de la transaction {{method}}",
+      "referenceCheque": "Numéro du chèque",
+      "referenceOther": "Référence (facultatif)",
+      "referencePlaceholder": "Copiez la référence du SMS reçu",
+      "date": "Date du paiement",
+      "note": "Note (facultatif)",
+      "submit": "Valider l’encaissement",
+      "recorded": "Paiement de {{amount}} enregistré.",
+      "notPayable": {
+        "title": "Cette facture ne reçoit pas de paiement",
+        "description": "Seule une facture validée, ni payée ni annulée, peut être encaissée.",
+        "back": "Retour à la facture"
+      },
+      "validation": {
+        "amount": "Saisissez le montant reçu.",
+        "amountAbove": "Le montant dépasse le reste à payer ({{amount}}).",
+        "reference": "Indiquez la référence.",
+        "dateFuture": "La date ne peut pas être dans le futur."
+      },
+      "overdue_one": "{{count}} j de retard",
+      "overdue_other": "{{count}} j de retard"
+    },
+    "pick": {
+      "title": "Encaisser",
+      "description": "Choisissez la facture que le client règle.",
+      "search": "Rechercher une facture",
+      "empty": "Aucune facture à encaisser.",
+      "pick": "Encaisser la facture {{number}} de {{customer}}"
+    }
+  },
+  "export": {
+    "date": "Date",
+    "quote": "Devis d’origine",
+    "daysOverdue": "Jours de retard",
+    "reference": "Référence"
+  }
+}

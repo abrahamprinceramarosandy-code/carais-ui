@@ -1,0 +1,30 @@
+{
+ "admin-sidebar": [
+  "Accueil",
+  "Ventes",
+  "À encaisser",
+  "Clients",
+  "Stock",
+  "Achats",
+  "Paramètres"
+ ],
+ "admin-topbar": "Rechercher un client, un produit, une facture… 5 AD Admin Demo Entreprise Test · Administrateur",
+ "admin-bottom": [
+  "Accueil Ventes Clients Stock Plus"
+ ],
+ "admin-fabCandidates": 8,
+ "admin-quick": [
+  "Nouveau devis",
+  "Nouvelle facture",
+  "Nouveau client",
+  "Encaisser"
+ ],
+ "sales-a-sidebar": [
+  "Accueil",
+  "Ventes",
+  "À encaisser",
+  "Clients",
+  "Stock"
+ ],
+ "sales-a-topbar": "Rechercher un client, un produit, une facture… 3 QA QA-Commercial A Entreprise Test · Commercial"
+}

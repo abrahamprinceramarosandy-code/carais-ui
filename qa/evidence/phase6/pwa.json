@@ -1,0 +1,35 @@
+{
+ "manifest": {
+  "name": "Carais",
+  "short_name": "Carais",
+  "description": "Carais : clients, ventes, stock, achats et recouvrement.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F6F8",
+  "theme_color": "#0D2E43",
+  "lang": "fr",
+  "scope": "/",
+  "icons": [
+   {
+    "src": "pwa-192x192.png",
+    "sizes": "192x192",
+    "type": "image/png"
+   },
+   {
+    "src": "pwa-512x512.png",
+    "sizes": "512x512",
+    "type": "image/png"
+   },
+   {
+    "src": "maskable-icon-512x512.png",
+    "sizes": "512x512",
+    "type": "image/png",
+    "purpose": "maskable"
+   }
+  ]
+ },
+ "installability": [],
+ "cachedCount": 244,
+ "apiCached": [],
+ "offlineText": "Vos ventes, votre stock et vos encaissements, au même endroit. Clients, devis, factures et stock réunis Les impayés suivis avant qu’il ne soit trop tard Sur ordinateur comme sur téléphone Centralise · Accompagne · Rentabilise Se connecter Bon retour parmi nous. Numéro de téléphone ou e-mail Mot de p"
+}

@@ -1,0 +1,49 @@
+# Hébergement Netlify du front (fichiers statiques de `dist/`). Domaine : https://app.carais.org, seule origine
+# acceptée par le CORS de l'API avec http://localhost:5173. Voir README § Déploiement.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+  VITE_APP_NAME = "Carais"
+  # API sur le même site que le front : le cookie de session n'est pas « tiers » (Safari, Firefox)
+  VITE_API_BASE_URL = "https://api.carais.org"
+  VITE_DEFAULT_COUNTRY = "MG"
+
+# L'adresse Netlify par défaut ne peut pas joindre l'API (CORS) : renvoi vers le domaine de production
+[[redirects]]
+  from = "https://carais-app.netlify.app/*"
+  to = "https://app.carais.org/:splat"
+  status = 301
+  force = true
+
+# Application monopage : une adresse qui ne correspond à aucun fichier renvoie index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# index.html et sw.js gardent le cache par défaut de Netlify (revalidés à chaque visite) : une nouvelle version est
+# vue tout de suite. Les fichiers de assets/ ont un nom versionné : cache d'un an.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+
+# Si l'adresse de l'API change, mettre à jour connect-src et img-src (logo et photos servis par l'API).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.carais.org; font-src 'self'; connect-src 'self' https://api.carais.org; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+    Strict-Transport-Security = "max-age=31536000"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"

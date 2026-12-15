@@ -1,0 +1,87 @@
+<!-- Maquette « Principes et charte » — extrait statique du design V1 (police : DM Sans). Référence visuelle : ../screens/01-principes-et-charte.png -->
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8">
+<title>Aure — Principes et charte</title>
+
+</head>
+<body>
+<x-dc>
+
+<div style="width: 1440px; height: 980px; box-sizing: border-box; padding: 64px 72px; background: #F7F6F2; color: #1B2430; font-family: 'DM Sans', system-ui, sans-serif; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; align-items: center; gap: 20px">
+<svg width="64" height="64"  viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M5 19a9 9 0 0 1 18 0" stroke="#A4501E" stroke-width="2.4" stroke-linecap="round"></path><path d="M3 23h22" stroke="#1B2430" stroke-width="2.4" stroke-linecap="round"></path></svg>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h1 style="margin: 0; font-size: 56px; font-weight: 700; letter-spacing: -1px; line-height: 1">Aure · V1</h1>
+<p style="margin: 0; font-size: 20px; color: #5B6472; letter-spacing: 0.5px">Assiste · Unifie · Relance · Encaisse</p>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; flex: 1">
+
+<section style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #A4501E">5 règles d'expérience</h2>
+<div style="display: flex; gap: 14px"><span style="font-size: 28px; font-weight: 700; color: #A4501E; width: 28px">1</span><div><p style="margin: 0 0 4px; font-size: 18px; font-weight: 700">L'argent d'abord</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A5260">L'accueil montre ce qui rentre, ce qui manque et quoi faire aujourd'hui. Pas de tableaux à déchiffrer.</p></div></div>
+<div style="display: flex; gap: 14px"><span style="font-size: 28px; font-weight: 700; color: #A4501E; width: 28px">2</span><div><p style="margin: 0 0 4px; font-size: 18px; font-weight: 700">Une action principale par écran</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A5260">Un seul bouton terracotta : Relancer, Encaisser, Commander. Le reste est secondaire.</p></div></div>
+<div style="display: flex; gap: 14px"><span style="font-size: 28px; font-weight: 700; color: #A4501E; width: 28px">3</span><div><p style="margin: 0 0 4px; font-size: 18px; font-weight: 700">Les mots du commerçant</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A5260">« À encaisser » plutôt que « créances », « Le client paie sous 30 jours » plutôt que « échéance ».</p></div></div>
+<div style="display: flex; gap: 14px"><span style="font-size: 28px; font-weight: 700; color: #A4501E; width: 28px">4</span><div><p style="margin: 0 0 4px; font-size: 18px; font-weight: 700">Un état toujours lisible</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A5260">Chaque facture, produit ou commande porte un badge écrit en toutes lettres, jamais une couleur seule.</p></div></div>
+<div style="display: flex; gap: 14px"><span style="font-size: 28px; font-weight: 700; color: #A4501E; width: 28px">5</span><div><p style="margin: 0 0 4px; font-size: 18px; font-weight: 700">Pensé pour le téléphone</p><p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A5260">Boutons de 44 px minimum, saisie au pouce, écrans légers pour la 3G/4G.</p></div></div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #A4501E">Couleurs</h2>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="height: 64px; border-radius: 10px; background: #1B2430"></div><span style="font-size: 14px; font-weight: 700">Bleu nuit · #1B2430</span><span style="font-size: 13px; color: #5B6472">Structure, menu, texte</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="height: 64px; border-radius: 10px; background: #A4501E"></div><span style="font-size: 14px; font-weight: 700">Terracotta · #A4501E</span><span style="font-size: 13px; color: #5B6472">L'action principale</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="height: 64px; border-radius: 10px; background: #E8A774"></div><span style="font-size: 14px; font-weight: 700">Sable · #E8A774</span><span style="font-size: 13px; color: #5B6472">Détails sur fond foncé</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="height: 64px; border-radius: 10px; background: #F7F6F2; border: 1px solid #DAD6CC; box-sizing: border-box"></div><span style="font-size: 14px; font-weight: 700">Blanc cassé · #F7F6F2</span><span style="font-size: 13px; color: #5B6472">Fond général</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; background: #E3F1E8; color: #1F6B40; border-radius: 12px; padding: 5px 11px"><span style="width: 7px; height: 7px; border-radius: 50%; background: #2E7D4F"></span>Payée</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; background: #E6ECF5; color: #24426B; border-radius: 12px; padding: 5px 11px"><span style="width: 7px; height: 7px; border-radius: 50%; background: #24426B"></span>À venir</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; background: #FBEFD9; color: #7A4E0E; border-radius: 12px; padding: 5px 11px"><span style="width: 7px; height: 7px; border-radius: 50%; background: #B7791F"></span>Stock bas</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; background: #FBE4E1; color: #9B1C12; border-radius: 12px; padding: 5px 11px"><span style="width: 7px; height: 7px; border-radius: 50%; background: #B42318"></span>En retard</span>
+<span style="display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; background: #ECEAE3; color: #4A5260; border-radius: 12px; padding: 5px 11px"><span style="width: 7px; height: 7px; border-radius: 50%; background: #4A5260"></span>Brouillon</span>
+</div>
+<h2 style="margin: 12px 0 0; font-size: 14px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #A4501E">Typographie · DM Sans</h2>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 28px; font-weight: 700">28 · Titre d'écran</span>
+<span style="font-size: 20px; font-weight: 700">20 · Montant clé</span>
+<span style="font-size: 16px; font-weight: 600">16 · Titre de bloc</span>
+<span style="font-size: 14px">14 · Texte courant, tableaux</span>
+<span style="font-size: 12px; color: #5B6472">12 · Légendes</span>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #A4501E">Composants</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<button style="height: 44px; padding: 0 18px; border: 0; border-radius: 10px; background: #A4501E; color: #FFFFFF; font: inherit; font-size: 15px; font-weight: 600">Action principale</button>
+<button style="height: 44px; padding: 0 18px; border-radius: 10px; border: 1px solid #CFCAC0; background: #FFFFFF; color: #1B2430; font: inherit; font-size: 15px; font-weight: 600">Secondaire</button>
+<button style="height: 44px; padding: 0 12px; border: 0; background: transparent; color: #A4501E; font: inherit; font-size: 15px; font-weight: 600">Lien</button>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Champ montant
+<span style="display: flex; align-items: baseline; gap: 8px; padding: 8px 14px; background: #FFFFFF; border: 1px solid #CFCAC0; border-radius: 10px">
+<input type="text" value="1 200 000" style="flex: 1; min-width: 0; border: 0; outline: none; background: transparent; font: inherit; font-size: 20px; font-weight: 700; color: #1B2430">
+<span style="font-size: 15px; color: #5B6472">Ar</span>
+</span>
+<span style="font-size: 12px; font-weight: 400; color: #5B6472">Espaces automatiques, pas de décimales</span>
+</label>
+<div style="background: #FFFFFF; border: 1px solid #E4E1D8; border-radius: 12px; display: flex; align-items: center; gap: 12px; padding: 12px 14px">
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #B42318"></span>
+<span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 600">Ligne « À faire »</span><span style="font-size: 13px; color: #5B6472">un fait + un bouton</span></span>
+<button style="height: 38px; padding: 0 14px; border: 0; border-radius: 10px; background: #A4501E; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600">Agir</button>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5; color: #4A5260">
+<span><b style="color: #1B2430">Rayons</b> 10 px (boutons, champs) · 14 px (cartes)</span>
+<span><b style="color: #1B2430">Espacements</b> 8 · 12 · 16 · 22 · 28 · 40 px</span>
+<span><b style="color: #1B2430">Navigation</b> menu latéral sur ordinateur ; 5 onglets + bouton « + » sur téléphone</span>
+</div>
+</section>
+</div>
+</div>
+</x-dc>
+
+
+
+</body></html>

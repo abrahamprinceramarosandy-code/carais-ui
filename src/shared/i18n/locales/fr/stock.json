@@ -1,0 +1,409 @@
+{
+  "nav": {
+    "label": "Sections du stock",
+    "products": "Produits",
+    "movements": "Mouvements",
+    "inventories": "Inventaires"
+  },
+  "list": {
+    "title": "Stock",
+    "summary_one": "{{count}} produit actif",
+    "summary_other": "{{count}} produits actifs",
+    "stockValue": "valeur du stock {{value}}",
+    "new": "Nouveau produit",
+    "searchLabel": "Rechercher un produit",
+    "searchPlaceholder": "Nom, référence ou code-barres",
+    "caption": "Liste des produits",
+    "columns": {
+      "product": "Produit",
+      "reference": "Référence",
+      "stock": "En stock",
+      "salePrice": "Prix de vente",
+      "purchasePrice": "Prix d’achat",
+      "status": "État",
+      "action": "Action"
+    },
+    "filters": {
+      "label": "État du stock",
+      "all": "Tous ({{count}})",
+      "toOrder": "À commander ({{count}})",
+      "out": "Rupture ({{count}})",
+      "category": "Catégorie",
+      "allCategories": "Toutes les catégories",
+      "status": "Statut",
+      "statusActive": "Actifs",
+      "statusInactive": "Inactifs",
+      "statusAll": "Actifs et inactifs",
+      "clear": "Effacer les filtres",
+      "more": "Filtres",
+      "moreCount": "Filtres ({{count}})",
+      "allPlain": "Tous",
+      "toOrderPlain": "À commander",
+      "outPlain": "Rupture",
+      "dormant": "Dormants ({{count}})",
+      "dormantPlain": "Dormants"
+    },
+    "stockLine": "{{quantity}} {{unit}}",
+    "threshold": "alerte à {{threshold}}",
+    "adjust": "Ajuster",
+    "adjustLabel": "Ajuster le stock de {{name}}",
+    "openProduct": "Ouvrir la fiche de {{name}}",
+    "empty": {
+      "title": "Aucun produit",
+      "description": "Ajoutez vos produits pour suivre le stock, préparer devis et factures.",
+      "action": "Créer votre premier produit"
+    },
+    "noResults": {
+      "title": "Aucun produit trouvé",
+      "description": "Aucun produit ne correspond à ces critères."
+    },
+    "error": "Impossible de charger les produits",
+    "footnote": "Le stock bouge tout seul : il baisse à chaque bon de livraison et monte à chaque réception d’achat. « Ajuster » sert seulement aux corrections (casse, perte, don)."
+  },
+  "detail": {
+    "back": "Stock",
+    "edit": "Modifier",
+    "adjust": "Ajuster le stock",
+    "deactivate": "Désactiver",
+    "reactivate": "Réactiver",
+    "reference": "Réf. {{reference}}",
+    "stock": "En stock",
+    "threshold": "Seuil d’alerte : {{threshold}} {{unit}}",
+    "stockValue": "Valeur du stock",
+    "salePrice": "Prix de vente",
+    "purchasePrice": "Prix d’achat",
+    "tabs": {
+      "info": "Informations",
+      "movements": "Mouvements",
+      "purchasePrices": "Prix d’achat"
+    },
+    "info": {
+      "reference": "Référence",
+      "barcode": "Code-barres",
+      "category": "Catégorie",
+      "unit": "Unité",
+      "vatRate": "TVA",
+      "vatDefault": "Taux de l’entreprise",
+      "vatValue": "{{rate}} %",
+      "description": "Description",
+      "createdAt": "Créé le",
+      "empty": "Non renseigné",
+      "unitDecimals": "Quantités à virgule possibles",
+      "unitIntegers": "Quantités entières seulement",
+      "lastSale": "Dernière vente",
+      "neverSold": "Aucune vente",
+      "dormantHint": "Produit dormant : pensez à une promotion pour l’écouler."
+    },
+    "purchasePrices": {
+      "reference": "Prix d’achat de référence",
+      "referenceHint": "Dernier prix payé",
+      "lowest": "Prix le plus bas",
+      "suppliers": "Par fournisseur",
+      "caption": "Prix d’achat par fournisseur",
+      "columns": {
+        "supplier": "Fournisseur",
+        "last": "Dernier prix",
+        "lowest": "Plus bas",
+        "highest": "Plus haut",
+        "count": "Achats"
+      },
+      "lastOn": "le {{date}}",
+      "chart": "Évolution du prix d’achat",
+      "chartCaption": "Derniers prix d’achat payés",
+      "error": "Impossible de charger les prix d’achat.",
+      "empty": {
+        "title": "Aucun achat enregistré",
+        "description": "Les prix payés apparaîtront ici après la première réception de ce produit."
+      },
+      "priceRequest": "Créer une demande de prix"
+    },
+    "notFound": {
+      "title": "Produit introuvable",
+      "description": "Ce produit n’existe pas ou n’appartient pas à votre entreprise.",
+      "back": "Retour au stock"
+    },
+    "error": "Impossible de charger ce produit",
+    "deactivateConfirm": {
+      "title": "Désactiver ce produit ?",
+      "message": "Il ne sera plus proposé dans les devis et factures. Son historique est conservé et vous pourrez le réactiver.",
+      "confirm": "Désactiver"
+    },
+    "deactivated": "Produit désactivé.",
+    "reactivated": "Produit réactivé.",
+    "photo": {
+      "title": "Photo",
+      "alt": "Photo de {{name}}",
+      "none": "Aucune photo",
+      "upload": "Ajouter une photo",
+      "change": "Changer la photo",
+      "remove": "Retirer",
+      "hint": "Facultatif. PNG ou JPEG, 2 Mo au plus.",
+      "formatError": "Format non pris en charge : envoyez une image PNG ou JPEG.",
+      "sizeError": "Photo trop lourde : 2 Mo au plus.",
+      "removeTitle": "Retirer la photo ?",
+      "removeMessage": "Vous pourrez en ajouter une autre à tout moment.",
+      "removeConfirm": "Retirer la photo",
+      "uploaded": "Photo enregistrée.",
+      "removed": "Photo retirée."
+    }
+  },
+  "movements": {
+    "title": "Mouvements de stock",
+    "description": "Entrées, sorties, ajustements et inventaires, du plus récent au plus ancien.",
+    "caption": "Mouvements de stock",
+    "columns": {
+      "date": "Date",
+      "product": "Produit",
+      "type": "Type",
+      "quantity": "Quantité",
+      "balance": "Stock après",
+      "reason": "Motif / document",
+      "user": "Par"
+    },
+    "filters": {
+      "product": "Produit",
+      "allProducts": "Tous les produits",
+      "productLoading": "Chargement…",
+      "productUnknown": "Produit introuvable",
+      "pickTitle": "Filtrer par produit",
+      "pickDescription": "Seuls les mouvements de ce produit s’affichent.",
+      "noProducts": "Aucun produit ne correspond à cette recherche.",
+      "clearProduct": "Retirer le filtre produit",
+      "type": "Type",
+      "allTypes": "Tous les types",
+      "from": "Du",
+      "to": "Au",
+      "clear": "Effacer les filtres"
+    },
+    "types": {
+      "IN": "Entrée",
+      "OUT": "Sortie",
+      "ADJUSTMENT": "Ajustement",
+      "INVENTORY": "Inventaire",
+      "INITIAL": "Stock initial"
+    },
+    "documents": {
+      "DELIVERY_NOTE": "Bon de livraison {{number}}",
+      "GOODS_RECEIPT": "Réception {{number}}",
+      "INVENTORY": "Inventaire {{number}}"
+    },
+    "empty": {
+      "title": "Aucun mouvement",
+      "description": "Les entrées, sorties et ajustements de stock apparaîtront ici."
+    },
+    "noResults": {
+      "title": "Aucun mouvement trouvé",
+      "description": "Aucun mouvement ne correspond à ces critères."
+    },
+    "error": "Impossible de charger les mouvements",
+    "seeAll": "Voir tous les mouvements",
+    "newAdjustment": "Nouvel ajustement"
+  },
+  "adjust": {
+    "title": "Ajuster le stock",
+    "description": "{{name}} · stock actuel : {{quantity}} {{unit}}",
+    "direction": "Opération",
+    "add": "Ajouter",
+    "remove": "Retirer",
+    "quantity": "Quantité",
+    "reason": "Motif",
+    "reasonPlaceholder": "Ex. : casse pendant le transport",
+    "presets": {
+      "label": "Motifs fréquents",
+      "breakage": "Casse",
+      "loss": "Perte",
+      "gift": "Don",
+      "correction": "Correction de saisie",
+      "expired": "Produit périmé"
+    },
+    "preview": "Stock après ajustement : {{quantity}} {{unit}}",
+    "submit": "Enregistrer l’ajustement",
+    "saved": "Stock ajusté.",
+    "pickDescription": "Choisissez le produit dont le stock est à corriger.",
+    "searchLabel": "Rechercher un produit",
+    "searchPlaceholder": "Nom, référence ou code-barres",
+    "noProducts": "Aucun produit actif ne correspond à cette recherche.",
+    "productsError": "Impossible de charger les produits.",
+    "changeProduct": "Changer de produit",
+    "pickOption": "{{name}} · {{reference}} · stock {{quantity}} {{unit}}"
+  },
+  "form": {
+    "createTitle": "Nouveau produit",
+    "editTitle": "Modifier le produit",
+    "sections": {
+      "identity": "Identification",
+      "prices": "Prix",
+      "stock": "Stock"
+    },
+    "reference": "Référence",
+    "referencePlaceholder": "BOI-001",
+    "name": "Nom du produit",
+    "barcode": "Code-barres",
+    "description": "Description",
+    "category": "Catégorie",
+    "categoryNone": "Sans catégorie",
+    "unit": "Unité",
+    "unitPlaceholder": "Choisir une unité",
+    "purchasePrice": "Prix d’achat",
+    "salePrice": "Prix de vente",
+    "vatRate": "Taux de TVA",
+    "vatRateHint": "Laissez vide pour appliquer le taux de l’entreprise.",
+    "margin": "Marge : {{amount}} ({{rate}} %)",
+    "alertThreshold": "Seuil d’alerte",
+    "alertThresholdHint": "« Stock bas » dès que le stock atteint ce niveau.",
+    "initialStock": "Stock de départ",
+    "initialStockHint": "Crée un mouvement « Stock initial ». Laissez vide si le stock est à zéro.",
+    "submitCreate": "Créer le produit",
+    "submitEdit": "Enregistrer",
+    "cancel": "Annuler",
+    "created": "Produit créé.",
+    "updated": "Modifications enregistrées."
+  },
+  "validation": {
+    "referenceRequired": "Saisissez une référence.",
+    "nameRequired": "Saisissez le nom du produit.",
+    "unitRequired": "Choisissez une unité.",
+    "quantityInvalid": "Saisissez une quantité positive (3 décimales au plus).",
+    "quantityRequired": "Saisissez une quantité supérieure à zéro.",
+    "vatInvalid": "Saisissez un taux entre 0 et 100.",
+    "reasonRequired": "Indiquez le motif de l’ajustement.",
+    "insufficientStock": "Le stock ne peut pas devenir négatif : vous ne pouvez retirer que {{quantity}} {{unit}} au plus."
+  },
+  "inventory": {
+    "list": {
+      "title": "Inventaires",
+      "description": "Comptages du stock réel : les écarts validés corrigent le stock.",
+      "caption": "Liste des inventaires",
+      "new": "Nouvel inventaire",
+      "columns": {
+        "number": "Inventaire",
+        "scope": "Périmètre",
+        "progress": "Comptage",
+        "status": "Statut",
+        "createdAt": "Commencé le",
+        "validatedAt": "Validé le"
+      },
+      "filters": {
+        "label": "Statut",
+        "all": "Tous",
+        "inProgress": "En cours",
+        "validated": "Validés",
+        "cancelled": "Annulés",
+        "clear": "Effacer le filtre"
+      },
+      "progress": "{{counted}} sur {{total}}",
+      "empty": {
+        "title": "Aucun inventaire",
+        "description": "Lancez un inventaire pour comparer le stock réel au stock enregistré.",
+        "action": "Lancer un premier inventaire"
+      },
+      "noResults": {
+        "title": "Aucun inventaire trouvé",
+        "description": "Aucun inventaire ne correspond à ce statut."
+      },
+      "error": "Impossible de charger les inventaires",
+      "open": "Ouvrir l’inventaire {{number}}"
+    },
+    "scope": {
+      "all": "Tous les produits",
+      "category": "Catégorie : {{name}}"
+    },
+    "create": {
+      "title": "Nouvel inventaire",
+      "description": "Une ligne est créée pour chaque produit actif du périmètre, avec son stock actuel.",
+      "scope": "Périmètre",
+      "allProducts": "Tous les produits actifs",
+      "notes": "Notes (facultatif)",
+      "notesPlaceholder": "Ex. : rayon maçonnerie, comptage du samedi",
+      "submit": "Lancer l’inventaire",
+      "created": "Inventaire lancé."
+    },
+    "detail": {
+      "back": "Inventaires",
+      "title": "Inventaire {{number}}",
+      "startedAt": "commencé le {{date}} à {{time}}",
+      "validatedAt": "validé le {{date}} à {{time}}",
+      "remaining_one": "{{count}} restant",
+      "remaining_other": "{{count}} restants",
+      "complete": "Tout est compté",
+      "counting": "Comptage",
+      "searchLabel": "Rechercher un produit à compter",
+      "searchPlaceholder": "Nom ou référence",
+      "filters": {
+        "label": "Lignes",
+        "all": "Tous",
+        "toCount": "À compter ({{count}})",
+        "discrepancies": "Écarts ({{count}})"
+      },
+      "columns": {
+        "product": "Produit",
+        "theoretical": "Selon Carais",
+        "theoreticalInline": "Selon Carais : {{quantity}}",
+        "counted": "Compté",
+        "difference": "Écart"
+      },
+      "countLabel": "Quantité comptée pour {{name}}",
+      "toCount": "À compter",
+      "saving": "Enregistrement…",
+      "saved": "Enregistré",
+      "notCounted": "Non compté",
+      "noLines": "Aucune ligne ne correspond.",
+      "discrepancies": {
+        "title": "Écarts trouvés",
+        "empty": "Aucun écart pour le moment.",
+        "emptyClosed": "Aucun écart entre les comptages et le stock.",
+        "noReason": "Motif non indiqué",
+        "reason": "Motif",
+        "reasonPlaceholder": "Choisir…",
+        "otherPlaceholder": "Précisez le motif",
+        "save": "Enregistrer le motif",
+        "missingReason": "Comptage enregistré. Motif à indiquer avant la validation."
+      },
+      "reasons": {
+        "damaged": "Produit abîmé ou cassé",
+        "loss": "Perte ou vol",
+        "receipt": "Réception non saisie",
+        "delivery": "Livraison non saisie",
+        "entryError": "Erreur de saisie précédente",
+        "other": "Autre motif…"
+      },
+      "validate": "Valider l’inventaire",
+      "validateHint": "Disponible quand tous les produits sont comptés et chaque écart a un motif. Le stock sera alors corrigé avec vos chiffres.",
+      "validateReady": "Tout est compté et chaque écart a un motif. Le stock sera corrigé avec vos chiffres.",
+      "validateMissingReasons_one": "Tout est compté. Indiquez le motif de l’écart restant pour valider.",
+      "validateMissingReasons_other": "Tout est compté. Indiquez le motif des {{count}} écarts restants pour valider.",
+      "validateAdminOnly": "La validation est faite par l’administrateur. Vos comptages sont enregistrés au fur et à mesure.",
+      "validateConfirm": {
+        "title": "Valider l’inventaire ?",
+        "message_zero": "Aucun écart : le stock est confirmé tel quel. Cette validation est définitive.",
+        "message_one": "{{count}} écart sera reporté dans le stock sous forme d’ajustement. Cette validation est définitive.",
+        "message_other": "{{count}} écarts seront reportés dans le stock sous forme d’ajustements. Cette validation est définitive.",
+        "confirm": "Valider et corriger le stock"
+      },
+      "validated": "Inventaire validé : le stock est corrigé.",
+      "cancel": "Annuler l’inventaire",
+      "cancelConfirm": {
+        "title": "Annuler cet inventaire ?",
+        "message": "Les comptages saisis seront abandonnés et le stock ne sera pas modifié.",
+        "confirm": "Annuler l’inventaire"
+      },
+      "cancelled": "Inventaire annulé.",
+      "readOnlyValidated": "Inventaire validé : le stock a été corrigé selon ces comptages.",
+      "readOnlyCancelled": "Inventaire annulé : le stock n’a pas été modifié.",
+      "cancelledReason": "Motif : {{reason}}",
+      "notFound": {
+        "title": "Inventaire introuvable",
+        "description": "Cet inventaire n’existe pas ou n’appartient pas à votre entreprise.",
+        "back": "Retour aux inventaires"
+      },
+      "error": "Impossible de charger cet inventaire",
+      "progress_one": "{{count}} produit compté sur {{total}}",
+      "progress_other": "{{count}} produits comptés sur {{total}}"
+    }
+  },
+  "export": {
+    "time": "Heure",
+    "reason": "Motif",
+    "document": "Document"
+  }
+}

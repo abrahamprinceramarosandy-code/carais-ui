@@ -1,0 +1,17 @@
+dist
+coverage
+playwright-report
+test-results
+package-lock.json
+src/shared/api/schema.d.ts
+src/assets/brand
+public
+docs/design
+docs/specs/*.pdf
+
+# Documentation et kit Claude : rédigés à la main, hors formatage automatique
+docs
+.claude
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json

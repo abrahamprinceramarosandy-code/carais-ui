@@ -1,0 +1,128 @@
+- main [ref=f4e7]:
+  - link "Devis" [ref=f4e8] [cursor=pointer]:
+    - /url: /ventes/devis
+  - heading "Nouveau devis" [level=1] [ref=f4e13]
+  - generic [ref=f4e14]:
+    - generic [ref=f4e15]:
+      - generic [ref=f4e16]:
+        - heading "1. Client" [level=2] [ref=f4e17]
+        - generic [ref=f4e18]:
+          - generic [ref=f4e19]: Client
+          - generic [ref=f4e21]:
+            - generic [ref=f4e22]:
+              - generic [ref=f4e23]: Rechercher un client
+              - searchbox "Rechercher un client" [ref=f4e24]
+            - list [ref=f4e26]:
+              - listitem [ref=f4e27]:
+                - button "Choisir Client droits 1792480975805" [ref=f4e28]:
+                  - generic [ref=f4e29]:
+                    - generic [ref=f4e30]: Client droits 1792480975805
+                    - generic [ref=f4e31]: +261 38 19 758 05
+              - listitem [ref=f4e34]:
+                - button "Choisir Client test Carais" [ref=f4e35]:
+                  - generic [ref=f4e36]:
+                    - generic [ref=f4e37]: Client test Carais
+                    - generic [ref=f4e38]: +261 34 99 000 01 · Toamasina
+              - listitem [ref=f4e41]:
+                - button "Choisir Client V2110b" [ref=f4e42]:
+                  - generic [ref=f4e43]:
+                    - generic [ref=f4e44]: Client V2110b
+                    - generic [ref=f4e45]: +261 32 02 009 17
+              - listitem [ref=f4e48]:
+                - button "Choisir Client V2110b" [ref=f4e49]:
+                  - generic [ref=f4e50]:
+                    - generic [ref=f4e51]: Client V2110b
+                    - generic [ref=f4e52]: +261 32 02 009 17 · Toamasina
+              - listitem [ref=f4e55]:
+                - button "Choisir QA-Client 01" [ref=f4e56]:
+                  - generic [ref=f4e57]:
+                    - generic [ref=f4e58]: QA-Client 01
+                    - generic [ref=f4e59]: +261 34 00 100 01 · Toamasina
+              - listitem [ref=f4e62]:
+                - button "Choisir QA-Client 02" [ref=f4e63]:
+                  - generic [ref=f4e64]:
+                    - generic [ref=f4e65]: QA-Client 02
+                    - generic [ref=f4e66]: +261 34 00 100 02 · Mahajanga
+              - listitem [ref=f4e69]:
+                - button "Choisir QA-Client 03" [ref=f4e70]:
+                  - generic [ref=f4e71]:
+                    - generic [ref=f4e72]: QA-Client 03
+                    - generic [ref=f4e73]: +261 34 00 100 03 · Fianarantsoa
+              - listitem [ref=f4e76]:
+                - button "Choisir QA-Client 04" [ref=f4e77]:
+                  - generic [ref=f4e78]:
+                    - generic [ref=f4e79]: QA-Client 04
+                    - generic [ref=f4e80]: +261 34 00 100 04 · Toliara
+            - paragraph [ref=f4e83]:
+              - text: Client absent de la liste ?
+              - button "Créer un client" [ref=f4e84]
+        - generic [ref=f4e85]:
+          - generic [ref=f4e86]:
+            - generic [ref=f4e87]: Date du devis
+            - textbox "Date du devis" [ref=f4e90]: 2026-10-29
+          - generic [ref=f4e91]:
+            - generic [ref=f4e92]: Valable jusqu’au
+            - textbox "Valable jusqu’au" [ref=f4e95]: 2026-11-28
+            - paragraph [ref=f4e96]: "Par défaut : 30 jours après la date du devis."
+          - generic [ref=f4e97]:
+            - generic [ref=f4e98]: Commercial
+            - combobox "Commercial" [ref=f4e100] [cursor=pointer]:
+              - option "Commercial du client" [selected]
+              - option "Admin Demo"
+              - option "Commercial test V1"
+              - option "QA-Commercial A"
+              - option "QA-Commercial B"
+              - option "QA-Desactive"
+              - option "QA-Verrou"
+          - generic [ref=f4e101]:
+            - generic [ref=f4e102]: Référence client
+            - textbox "Référence client" [ref=f4e105]:
+              - /placeholder: Ex. demande du 12 octobre
+      - generic [ref=f4e106]:
+        - heading "2. Articles" [level=2] [ref=f4e107]
+        - paragraph [ref=f4e108]: Ajoutez un premier article.
+        - generic [ref=f4e109]:
+          - button "Ajouter un article" [ref=f4e110]
+          - button "Ligne libre" [ref=f4e115]
+      - generic [ref=f4e117]:
+        - heading "3. Options" [level=2] [ref=f4e118]
+        - generic [ref=f4e119]:
+          - generic [ref=f4e120]:
+            - generic [ref=f4e121]: Remise globale
+            - combobox "Remise globale" [ref=f4e123] [cursor=pointer]:
+              - option "Sans remise" [selected]
+              - option "En %"
+              - option "En montant"
+          - generic [ref=f4e124]:
+            - generic [ref=f4e125]: Valeur de la remise globale
+            - textbox "Valeur de la remise globale" [disabled] [ref=f4e128]
+        - paragraph [ref=f4e129]: "Votre entreprise n’est pas assujettie à la TVA : le document n’affiche pas de TVA. Modifiable dans Paramètres."
+        - generic [ref=f4e130]:
+          - generic [ref=f4e131]: Note pour le client
+          - textbox "Note pour le client" [ref=f4e132]:
+            - /placeholder: Ex. livraison possible sous 48 h
+        - generic [ref=f4e133]:
+          - generic [ref=f4e134]:
+            - generic [ref=f4e135]: Conditions
+            - textbox "Conditions" [ref=f4e136]
+          - paragraph [ref=f4e137]: "Vide : les conditions générales de l’entreprise figurent sur le PDF."
+    - generic [ref=f4e139]:
+      - generic [ref=f4e140]:
+        - heading "Récapitulatif" [level=2] [ref=f4e141]
+        - generic [ref=f4e142]:
+          - generic [ref=f4e143]:
+            - term [ref=f4e144]: Sous-total HT
+            - definition [ref=f4e145]: 0 Ar
+          - generic [ref=f4e146]:
+            - term [ref=f4e147]: TVA
+            - definition [ref=f4e148]: Non applicable
+        - generic [ref=f4e149]:
+          - generic [ref=f4e150]: Total TTC
+          - generic [ref=f4e151]: 0 Ar
+        - paragraph [ref=f4e152]: "Arrêté à la somme de : Zéro ariary"
+        - paragraph [ref=f4e153]: "Aperçu : les montants définitifs sont calculés à l’enregistrement."
+      - generic [ref=f4e154]:
+        - button "Enregistrer le devis" [ref=f4e155]
+        - link "Annuler" [ref=f4e156] [cursor=pointer]:
+          - /url: /ventes/devis
+        - paragraph [ref=f4e157]: Le devis reçoit son numéro à l’enregistrement, en brouillon.

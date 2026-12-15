@@ -1,0 +1,195 @@
+﻿id_exigence;section_CDC;énoncé;module;type;criticité;statut;preuve
+R-001;§2.1;Dashboard : accès complet administrateur;Rôles;sécu;haute;VÉRIFIÉ;evidence/phase4/crawl/admin-1440.json (/ OK)
+R-002;§2.1;Dashboard : commercial en lecture, ses chiffres seulement, sans marge;Rôles;sécu;haute;VÉRIFIÉ;"crawl sales-a ; roles-data.spec « accueil : pas de marge » (margin null dans /dashboard)"
+R-003;§2.1;Dashboard : aucun accès magasinier;Rôles;sécu;haute;VÉRIFIÉ;"crawl warehouse (/ → /stock) ; roles-data.spec Magasinier"
+R-004;§2.1;Dashboard : gestionnaire en lecture;Rôles;sécu;moyenne;VÉRIFIÉ;"crawl manager-1440 ; roles-data.spec Gestionnaire (pas de marge)"
+R-005;§2.1;Clients : écriture administrateur;Rôles;sécu;haute;VÉRIFIÉ;crawl admin (/clients/nouveau, /modifier OK)
+R-006;§2.1;Clients : écriture commercial;Rôles;sécu;haute;VÉRIFIÉ;crawl sales-a (/clients/nouveau OK)
+R-007;§2.1;Clients : aucun accès magasinier (menu et URL);Rôles;sécu;haute;VÉRIFIÉ;"crawl warehouse (Accès réservé) ; nav.spec"
+R-008;§2.1;Clients : gestionnaire en lecture seule;Rôles;sécu;haute;VÉRIFIÉ;"crawl manager (nouveau / modifier refusés) ; roles-data.spec"
+R-009;§2.1;Ventes : écriture administrateur;Rôles;sécu;haute;VÉRIFIÉ;sales-chain.spec (admin)
+R-010;§2.1;Ventes : écriture commercial;Rôles;sécu;haute;VÉRIFIÉ;crawl sales-a (devis, commande, facture « nouveau » OK)
+R-011;§2.1;Ventes : magasinier en lecture des BL seulement;Rôles;sécu;haute;PARTIEL;"devis/factures refusés (crawl) ; commandes lisibles sans montants (écart assumé, 00-cartographie.md)"
+R-012;§2.1;Ventes : écriture gestionnaire;Rôles;sécu;moyenne;VÉRIFIÉ;crawl manager
+R-013;§2.1;BL : écriture administrateur;Rôles;sécu;haute;VÉRIFIÉ;sales-chain.spec (BL préparé et validé)
+R-014;§2.1;BL : commercial en lecture;Rôles;sécu;moyenne;VÉRIFIÉ;"crawl sales-a (/ventes/livraisons OK) ; permissions.ts deliveryNotes.edit sans SALES"
+R-015;§2.1;BL : écriture magasinier;Rôles;sécu;haute;PARTIEL;"accès liste et fiche vérifiés (crawl) ; création d'un BL par le magasinier non jouée en réel"
+R-016;§2.1;BL : gestionnaire en lecture;Rôles;sécu;moyenne;VÉRIFIÉ;crawl manager
+R-017;§2.1;Stock : écriture administrateur;Rôles;sécu;haute;VÉRIFIÉ;"modules.spec ajustement ; crawl"
+R-018;§2.1;Stock : commercial en lecture sans prix d'achat;Rôles;sécu;haute;VÉRIFIÉ;roles-data.spec (écran, DOM, API purchasePrice=null, CSV)
+R-019;§2.1;Stock : écriture magasinier;Rôles;sécu;haute;VÉRIFIÉ;crawl warehouse (/stock/produits/nouveau OK)
+R-020;§2.1;Stock : gestionnaire en lecture;Rôles;sécu;moyenne;VÉRIFIÉ;crawl manager (nouveau produit refusé)
+R-021;§2.1;Achats : écriture administrateur;Rôles;sécu;haute;VÉRIFIÉ;"crawl ; modules.spec comparatif → BC"
+R-022;§2.1;Achats : aucun accès commercial;Rôles;sécu;haute;VÉRIFIÉ;"crawl sales-a (9 routes /achats refusées) ; nav.spec ; 403 API purchase-orders"
+R-023;§2.1;Achats : magasinier en lecture + réceptions;Rôles;sécu;haute;VÉRIFIÉ;crawl warehouse (création DP/BC refusée, listes et fiches OK)
+R-024;§2.1;Achats : écriture gestionnaire;Rôles;sécu;moyenne;VÉRIFIÉ;crawl manager
+R-025;§2.1;Recouvrement : écriture administrateur;Rôles;sécu;haute;VÉRIFIÉ;"crawl ; modules.spec relance"
+R-026;§2.1;Recouvrement : commercial en lecture, ses clients;Rôles;sécu;haute;PARTIEL;"accès OK (crawl) ; lecture seule par permissions.ts (collections.edit sans SALES) ; filtrage « ses clients » assuré par l'API, non mesuré à l'écran"
+R-027;§2.1;Recouvrement : aucun accès magasinier;Rôles;sécu;haute;VÉRIFIÉ;crawl warehouse
+R-028;§2.1;Recouvrement : écriture gestionnaire;Rôles;sécu;moyenne;VÉRIFIÉ;crawl manager
+R-029;§2.1;Paramètres et utilisateurs : administrateur seulement;Rôles;sécu;haute;VÉRIFIÉ;"crawl (6 sections refusées à 3 rôles) ; 403 API PATCH /company et GET /users pour le commercial"
+R-030;§2;Le backend refuse les écritures interdites;Rôles;sécu;haute;VÉRIFIÉ;roles-data.spec (4 × 403)
+R-031;§2;Commercial : pas de marge nulle part;Rôles;sécu;haute;VÉRIFIÉ;"roles-data.spec (dashboard API margin null, écran) ; static-review contrôle 14"
+R-032;§2;Magasinier : aucun montant de vente;Rôles;sécu;haute;VÉRIFIÉ;roles-data.spec (stock, fiche, commandes, BL, CSV)
+R-033;§2;Commercial : seulement ses clients (cloisonnement A/B);Rôles;sécu;haute;VÉRIFIÉ;roles-data.spec Commercial A et B (recherche + URL directe → introuvable)
+R-034;§3.1;PWA installable (manifeste);Plateforme;fonctionnel;haute;VÉRIFIÉ;evidence/phase6/pwa.json (installabilityErrors = [])
+R-035;§3.1;Icônes 192 et 512 px;Plateforme;fonctionnel;moyenne;VÉRIFIÉ;pwa.json (192, 512, maskable 512)
+R-036;§3.1;Service worker;Plateforme;fonctionnel;haute;VÉRIFIÉ;pwa-a11y.spec PWA (contrôlé par le SW, coquille hors connexion)
+R-037;§3.1;Cache de la coquille, données toujours en ligne;Plateforme;fonctionnel;haute;VÉRIFIÉ;pwa.json (244 fichiers, 0 URL /api)
+R-038;§3.1;Largeur minimale 360 px sans débordement;Responsive;affichage;haute;VÉRIFIÉ;crawl admin-360 (48 écrans, débordement 0)
+R-039;§3.1;Trois points de rupture (mobile, tablette, ordinateur);Responsive;affichage;haute;VÉRIFIÉ;corrigé le 30/10 (QA-002) : 0 débordement sur 7 fiches à 390, 768, 1024, 1440 px
+R-040;§3.1;Navigateurs Chrome, Edge, Firefox, Safari iOS 16+, Android;Plateforme;compatibilité;haute;NON TESTÉ;seul Chromium disponible dans l'environnement de recette
+R-041;§3.2;Premier chargement < 3 s en 4G;Performance;perf;haute;ÉCHEC;Lighthouse connexion LCP 3,7 s, pages connectées 5,3–5,7 s (QA-001)
+R-042;§3.2;JS initial < 300 Ko compressé;Performance;perf;haute;VÉRIFIÉ;evidence/phase2/size.log (207,64 Ko gzip)
+R-043;§3.2;Chargement différé des modules;Performance;perf;moyenne;VÉRIFIÉ;"build.log (237 fichiers, une page par chunk) ; lazyPage dans les index de features"
+R-044;§3.2;Pagination serveur (20 par page) sur toutes les listes;Performance;perf;haute;VÉRIFIÉ;"clients : requête page=2&pageSize=20, 3 lignes en page 2 (phase6/clients-page2.png) ; autres listes : même composant PagedListBody + requêtes paginées observées (states.spec)"
+R-045;§3.2;Recherche avec temporisation 300 ms;Performance;perf;moyenne;VÉRIFIÉ;12 caractères → 1 requête (3 vitesses, CPU ×6), notes-interim.md
+R-046;§3.2;Lighthouse Performance ≥ 80 mobile;Performance;perf;haute;ÉCHEC;médianes 73 / 46 / 50 / 46 (lighthouse/idle)
+R-047;§3.2;Lighthouse PWA ≥ 90;Performance;perf;moyenne;NON TESTABLE;"catégorie PWA retirée de Lighthouse 13 ; installabilité vérifiée autrement (R-034)"
+R-048;§3.2;Lighthouse Accessibilité ≥ 90;Performance;a11y;haute;VÉRIFIÉ;100 sur les 4 pages
+R-049;§3.3;Langue française partout;Formats;format;moyenne;VÉRIFIÉ;"static-review contrôle 4 (0 reste anglais) ; captures"
+R-050;§3.3;Tous les textes via i18n;Formats;format;moyenne;PARTIEL;23 chaînes hors i18n (QA-026)
+R-051;§3.3;Monnaie « 1 250 000 Ar » sans décimales;Formats;format;haute;VÉRIFIÉ;"captures (44 935 Ar, 23 573 400 Ar) ; tests money.test"
+R-052;§3.3;Dates jj/mm/aaaa;Formats;format;moyenne;VÉRIFIÉ;captures (29/10/2026)
+R-053;§3.3;Heures HH:mm;Formats;format;basse;VÉRIFIÉ;journal de la commande « 29/10/2026 11:12 »
+R-054;§3.3;Fuseau Indian/Antananarivo quel que soit le navigateur;Formats;format;haute;VÉRIFIÉ;modules.spec : navigateur en America/Los_Angeles, échéance F-0016 affichée 03/11/2026 (identique à Antananarivo)
+R-055;§3.3;Téléphone affiché +261 XX XX XXX XX;Formats;format;moyenne;VÉRIFIÉ;listes et cartes (+261 34 00 100 01)
+R-056;§3.3;Saisie tolérante du téléphone (034…, +261…);Formats;format;moyenne;VÉRIFIÉ;"modules.spec : « +261 34 00 100 01 » accepté et enregistré +261340010001 ; « 12345 » → « Numéro de téléphone invalide »"
+R-057;§3.4;Contraste ≥ 4,5:1;Accessibilité;a11y;haute;VÉRIFIÉ;"axe color-contrast : 0 violation (crawl, 5 passages) ; Lighthouse a11y 100"
+R-058;§3.4;Cibles tactiles ≥ 44 × 44 px;Accessibilité;a11y;moyenne;ÉCHEC;47 éléments < 44 px sur 7 écrans à 390 px (pastilles 36 px, pagination 44×38, champs date 42 px) : phase8/touch-targets-390.json
+R-059;§3.4;Navigation complète au clavier;Accessibilité;a11y;haute;PARTIEL;"ordre de tabulation logique et focus visible (connexion) ; focus piégé dans les fenêtres mais non rendu au déclencheur après Échap (QA-031) ; zones défilantes non focalisables (QA-007)"
+R-060;§3.4;Libellés sur tous les champs;Accessibilité;a11y;haute;VÉRIFIÉ;"axe label / Lighthouse 100 ; libellés vus dans les snapshots"
+R-061;§3.4;Statut jamais par la couleur seule;Accessibilité;a11y;haute;VÉRIFIÉ;"badges libellés (Partiellement livrée, En retard…) ; status-map.ts"
+R-062;§3.4;Vocabulaire simple;Ergonomie;affichage;moyenne;VÉRIFIÉ;« À encaisser », « Le client accepte », « Rien à payer »
+R-063;§3.4;Actions principales toujours visibles;Ergonomie;affichage;moyenne;VÉRIFIÉ;captures 360/390/1440 (bouton principal en tête)
+R-064;§3.4;Confirmation avant suppression ou annulation;Ergonomie;fonctionnel;haute;VÉRIFIÉ;"static-review contrôle 11 ; confirmations jouées (envoi, acceptation, transformation, BL, facture)"
+R-065;§4.1;Code sur le dépôt GitHub dès le premier jour;Conventions;qualité;haute;NON LIVRÉ;pas de dépôt git (QA-017)
+R-066;§4.1;Branches main/develop/feature, PR relues;Conventions;qualité;moyenne;NON LIVRÉ;QA-017
+R-067;§4.1;Configuration par variables, .env non versionné, .env.example;Conventions;qualité;moyenne;PARTIEL;".env.example présent ; variable d'API facultative (QA-014) ; .gitignore incomplet (QA-027)"
+R-068;§4.1;Aucune URL ni clé en dur;Conventions;sécu;haute;VÉRIFIÉ;static-review contrôle 1 (0 occurrence)
+R-069;§4.1;Aucun secret dans le code;Conventions;sécu;haute;VÉRIFIÉ;corrigé le 30/10 (QA-003) : plus aucun identifiant réel dans src/ (grep Test2026 / 345678910)
+R-070;§4.1;README à jour;Conventions;qualité;moyenne;PARTIEL;QA-018
+R-071;§5.1;Ordinateur : barre latérale (logo, modules, paramètres);Coquille;affichage;haute;VÉRIFIÉ;nav.spec (1440)
+R-072;§5.1;Barre supérieure : recherche, entreprise, cloche, menu utilisateur;Coquille;affichage;haute;VÉRIFIÉ;nav menus.json « Rechercher… 5 AD Admin Demo Entreprise Test · Administrateur »
+R-073;§5.1;Mobile : barre basse 5 entrées;Coquille;affichage;haute;VÉRIFIÉ;menus.json « Accueil Ventes Clients Stock Plus »
+R-074;§5.1;Bouton « + » (devis, facture, client, encaisser);Coquille;fonctionnel;moyenne;VÉRIFIÉ;nav.spec (selon le rôle, absent pour le magasinier)
+R-075;§5.2;Session en cookie httpOnly, pas de jeton en localStorage;Sécurité;sécu;haute;VÉRIFIÉ;"cookies HttpOnly/Secure/SameSite=None ; stockages vides (5 comptes)"
+R-076;§5.2;Déconnexion après 30 min d'inactivité;Session;sécu;haute;VÉRIFIÉ;"auth.spec (horloge simulée) : connecté à 29 min, renvoyé à /connexion à 31 min avec « Vous avez été déconnecté après une période d’inactivité » ; défaut entre onglets (QA-009)"
+R-077;§5.2;Client API unique;API;qualité;haute;VÉRIFIÉ;static-review contrôle 1
+R-078;§5.2;401 → connexion;API;fonctionnel;haute;VÉRIFIÉ;"states.spec 401 (redirect=) ; auth.spec accès direct"
+R-079;§5.2;403 → message clair;API;fonctionnel;haute;VÉRIFIÉ;"states.spec 403 ; « Accès réservé » (crawl)"
+R-080;§5.2;404 → introuvable + retour;API;fonctionnel;moyenne;PARTIEL;"4 fiches OK ; identifiant mal formé → « Identifiant invalide » + Réessayer (QA-019)"
+R-081;§5.2;422 → erreurs champ par champ;API;fonctionnel;haute;VÉRIFIÉ;"référence en double sur le champ (phase5/errors/422-duplicate-reference.png) ; profil mot de passe actuel (auth.spec)"
+R-082;§5.2;500 → message clair;API;fonctionnel;haute;VÉRIFIÉ;states.spec 36/36 + écriture en 500 sans JSON brut
+R-083;§5.2;Totaux et encours = valeurs de l'API;API;calcul;haute;VÉRIFIÉ;"sales-chain : aperçu 44 935 = réponse API ; encours client mis à jour (79 870)"
+R-084;§5.2;Environnement de maquette;Outillage;qualité;basse;NON LIVRÉ;QA-015
+R-085;§5.3;Chargement : squelettes, pas d'écran blanc;États;état;haute;VÉRIFIÉ;states.spec 36/36
+R-086;§5.3;Vide : message + bouton d'action;États;état;moyenne;PARTIEL;9/14 listes avec action (QA-008)
+R-087;§5.3;Erreur : message + Réessayer qui relance;États;état;haute;VÉRIFIÉ;states.spec 36/36 (requête relancée, écran rétabli)
+R-088;§5.3;Hors connexion : bandeau + écritures désactivées;États;état;haute;VÉRIFIÉ;"states.spec 36/36 ; saisie conservée (phase5/offline-while-typing.png) ; oubli « Créer quand même » (QA-012)"
+R-089;§6.1;Connexion par e-mail ou téléphone;Auth;fonctionnel;haute;VÉRIFIÉ;admin par téléphone, comptes QA par e-mail (espaces et majuscules tolérés)
+R-090;§6.1;Case « Rester connecté »;Auth;fonctionnel;moyenne;VÉRIFIÉ;"cochée : cookies 30 jours ; décochée : carais_sid cookie de session (auth.spec)"
+R-091;§6.1;Lien « Mot de passe oublié »;Auth;fonctionnel;basse;VÉRIFIÉ;écran de connexion
+R-092;§6.1;Mot de passe oublié : message neutre;Auth;sécu;haute;VÉRIFIÉ;auth.spec : écran identique pour qa-sales-a et un compte inconnu (phase4/auth/forgot-*.png)
+R-093;§6.1;Premier accès : 8 caractères minimum;Auth;fonctionnel;haute;VÉRIFIÉ;phase3/invitation-short-password.png
+R-094;§6.1;Indicateur de robustesse;Auth;fonctionnel;basse;VÉRIFIÉ;phase3/invitation-strength.png (trop court / faible / bon / excellent)
+R-095;§6.1;Confirmation du mot de passe;Auth;fonctionnel;moyenne;VÉRIFIÉ;« Les deux mots de passe ne correspondent pas. »
+R-096;§6.1;Lien d'invitation expiré ou déjà utilisé;Auth;fonctionnel;moyenne;VÉRIFIÉ;phase3/invitation-reused-link.png
+R-097;§6.1;Profil : nom, e-mail, téléphone, mot de passe;Auth;fonctionnel;moyenne;VÉRIFIÉ;"auth.spec : nom modifié (« Profil enregistré. »), mot de passe actuel faux → champ en erreur (aria-invalid) ; changement de téléphone/e-mail présent, non rejoué"
+R-098;§6.1;5 échecs → message de blocage de l'API;Auth;sécu;haute;VÉRIFIÉ;auth.spec : 429 « Trop de tentatives depuis cette connexion. Réessayez dans 12 minutes. » affiché tel quel (phase4/auth/lockout.png)
+R-099;§6.1;Retour sur la page demandée après connexion;Auth;fonctionnel;haute;VÉRIFIÉ;"auth.spec : /ventes/factures/<F-0024> sans session → /connexion?redirect=… → retour sur la facture ; redirections externes refusées (4 charges)"
+R-100;§6.1;Sinon Dashboard / Ventes (commercial) / Stock (magasinier);Auth;fonctionnel;moyenne;VÉRIFIÉ;phase 3 : SALES → /ventes/devis, WAREHOUSE → /stock, MANAGER → /
+R-101;§6.2;Entreprise : identité, logo PNG/JPG 2 Mo, NIF, STAT, RCS, régime, TVA;Paramètres;fonctionnel;moyenne;VÉRIFIÉ;"logo GIF et 3 Mo refusés avant l’envoi, message PNG/JPEG et 2 Mo (modules.spec) ; champs d’identité affichés, non modifiés"
+R-102;§6.2;Documents : préfixes, numérotation, mentions, conditions, coordonnées;Paramètres;fonctionnel;moyenne;PARTIEL;"écran affiché (crawl) ; modification non rejouée (vérifiée le 19/10 selon progress.md)"
+R-103;§6.2;Taxes : TVA 20 % activable selon l'assujettissement;Paramètres;calcul;haute;VÉRIFIÉ;"modules.spec : entreprise assujettie → aperçu 15 000 HT + TVA = 18 000 Ar ; état d’origine restauré (vatSubject=false vérifié)"
+R-104;§6.2;Conditions de paiement modifiables;Paramètres;fonctionnel;moyenne;PARTIEL;"écran affiché (crawl) ; désactivation sans confirmation (QA-023)"
+R-105;§6.2;Utilisateurs : liste, invitation, rôle, désactivation sans suppression;Paramètres;fonctionnel;haute;VÉRIFIÉ;"invitation par l'UI (phase 3) ; menu « Désactiver l'accès », aucun « Supprimer »"
+R-106;§6.2;Catégories et unités;Paramètres;fonctionnel;basse;PARTIEL;écran affiché (crawl)
+R-107;§6.3;Liste clients : colonnes demandées;Clients;affichage;moyenne;VÉRIFIÉ;"CSV (Client, Type, Téléphone, Ville, Commercial, Encours, Retard, Plafond, Statut) ; captures"
+R-108;§6.3;Recherche nom, téléphone, NIF;Clients;fonctionnel;moyenne;PARTIEL;"recherche par nom vérifiée ; téléphone et NIF non rejoués"
+R-109;§6.3;Filtres commercial, ville, encours, retard;Clients;fonctionnel;moyenne;PARTIEL;"filtres présents (captures) ; résultats non rejoués"
+R-110;§6.3;Tri sur chaque colonne;Clients;fonctionnel;basse;NON TESTÉ;non rejoué en réel (tris corrigés le 21/10 selon progress.md)
+R-111;§6.3;Pagination;Clients;fonctionnel;moyenne;VÉRIFIÉ;R-044
+R-112;§6.3;Export CSV (UTF-8, accents, séparateur);Clients;fonctionnel;moyenne;VÉRIFIÉ;"phase7/csv-injection-clients.csv (BOM, « ; », accents)"
+R-113;§6.3;Cartes mobiles (nom, téléphone cliquable, encours);Clients;affichage;moyenne;VÉRIFIÉ;crawl/sales-a-390/_clients.jpg
+R-114;§6.3;Fiche : encours, retard, Nouveau devis, Nouvelle facture, Appeler, WhatsApp;Clients;fonctionnel;haute;VÉRIFIÉ;"tel:+261340010002 et https://wa.me/261340010002 ; boutons Nouveau devis / Nouvelle facture / Appeler / WhatsApp (phase4/modules/customer-history.png)"
+R-115;§6.3;Onglet Informations (plafond, alerte);Clients;fonctionnel;moyenne;PARTIEL;"badge « Plafond dépassé » (filtre et liste) ; fiche non détaillée"
+R-116;§6.3;Onglet Contacts (ajout, modification);Clients;fonctionnel;basse;NON TESTÉ;non rejoué en réel
+R-117;§6.3;Onglet Historique avec liens vers les documents;Clients;fonctionnel;moyenne;VÉRIFIÉ;historique de QA-Client Retard : relance, BL, factures avec liens (phase4/modules/customer-timeline-reminder.png)
+R-118;§6.3;Formulaire : nom et téléphone obligatoires, formats téléphone et e-mail;Clients;fonctionnel;haute;VÉRIFIÉ;modules.spec : téléphone et e-mail invalides signalés sur les champs
+R-119;§6.3;Doublon : avertissement puis création confirmée;Clients;fonctionnel;haute;VÉRIFIÉ;modules.spec : 409 → avertissement listant QA-Client 01 → « Créer quand même » → 201
+R-120;§6.4;Chaîne devis → commande → BL → facture → paiement;Ventes;fonctionnel;haute;VÉRIFIÉ;sales-chain.spec + evidence/phase4/sales-chain/01…10
+R-121;§6.4;Facture directe (comptoir);Ventes;fonctionnel;haute;PARTIEL;"9 factures directes créées par l'API et affichées ; parcours écran non rejoué"
+R-122;§6.4;Reprise automatique des lignes;Ventes;fonctionnel;haute;VÉRIFIÉ;commande et facture reprennent les 3 lignes et la remise (captures 03, 06)
+R-123;§6.4;Client : recherche à la frappe et création rapide;Ventes;fonctionnel;moyenne;PARTIEL;"recherche vérifiée ; création rapide non rejouée en réel (E2E simulés)"
+R-124;§6.4;Échéance calculée selon les conditions du client;Ventes;calcul;haute;NON TESTÉ;client comptant uniquement dans le parcours (échéance = date de facture)
+R-125;§6.4;Lignes : produit (nom/réf), ligne libre, quantité, unité, PU, remise %/montant, total;Ventes;fonctionnel;haute;VÉRIFIÉ;"sales-chain étape 1 (remise % ; remise en montant non rejouée)"
+R-126;§6.4;Ajout, suppression, réordonnancement des lignes;Ventes;fonctionnel;moyenne;VÉRIFIÉ;"« Monter la ligne 3 » vérifié ; suppression présente (« Retirer la ligne »)"
+R-127;§6.4;Stock disponible affiché + avertissement sans blocage;Ventes;fonctionnel;moyenne;PARTIEL;"« En stock : 100 Pièce » affiché ; dépassement non rejoué"
+R-128;§6.4;Pied : HT, remise globale, TVA, TTC, montant en lettres, notes;Ventes;calcul;haute;VÉRIFIÉ;47 300 / −2 365 / 44 935 Ar, « Quarante-quatre mille neuf cent trente-cinq ariary »
+R-129;§6.4;Actions : brouillon, valider, PDF, partage, dupliquer, transformer, annuler (motif);Ventes;fonctionnel;haute;PARTIEL;"valider, transformer vérifiés ; PDF, partage, dupliquer, annuler non rejoués en réel"
+R-130;§6.4;Facture émise non modifiable;Ventes;sécu;haute;VÉRIFIÉ;"plus de « Modifier » ; URL /modifier sans formulaire (capture 08)"
+R-131;§6.4;Statuts du devis (6);Ventes;état;moyenne;PARTIEL;"Brouillon, Envoyé, Accepté, Transformé, Expiré (badge « Expiré » selon progress) vus ; Refusé non rejoué"
+R-132;§6.4;Statuts de la commande;Ventes;état;moyenne;PARTIEL;Confirmée, Partiellement livrée vus
+R-133;§6.4;Statuts du BL (Préparé, Livré);Ventes;état;moyenne;VÉRIFIÉ;captures 04 et 05
+R-134;§6.4;Statuts de la facture;Ventes;état;haute;PARTIEL;"Brouillon, Partiellement payée, En retard vus ; Payée et Annulée non rejoués"
+R-135;§6.4;BL : quantités livrées, livraison partielle, sortie de stock;Ventes;fonctionnel;haute;VÉRIFIÉ;"stock QA-P04 −1 (API) ; commande « Partiellement livrée »"
+R-136;§6.4;BL : emplacement de signature;Ventes;affichage;basse;VÉRIFIÉ;texte « signature » sur la fiche du BL (sales-chain étape 4)
+R-137;§6.4;Paiement : date, montant partiel, 7 modes, référence, note;Ventes;fonctionnel;haute;VÉRIFIÉ;phase4/sales-chain/09a, 09b, 10
+R-138;§6.4;Statut facture et encours depuis l'API;Ventes;calcul;haute;VÉRIFIÉ;"PARTIALLY_PAID 10 000 / 44 935 ; encours 79 870"
+R-139;§6.4;Paiement supérieur au reste refusé;Ventes;calcul;haute;VÉRIFIÉ;« Le montant dépasse le reste à payer (44 935 Ar). »
+R-140;§6.4;Listes avec filtres et totaux de la sélection;Ventes;fonctionnel;moyenne;PARTIEL;"filtres et SelectionTotals présents ; « le total suit les filtres » non rejoué"
+R-141;§6.5;Liste produits (colonnes, statut libellé + couleur);Stock;affichage;haute;VÉRIFIÉ;"roles-data (ligne « QA-Produit 05 … En stock ») ; captures"
+R-142;§6.5;Fiche produit + onglets Mouvements et Prix d'achat;Stock;fonctionnel;moyenne;PARTIEL;"fiche affichée (crawl) ; onglet prix d'achat non détaillé"
+R-143;§6.5;Photo facultative (contrôle format et poids);Stock;fonctionnel;basse;VÉRIFIÉ;modules.spec : GIF et PNG de 3 Mo refusés, aucun envoi
+R-144;§6.5;Mouvements chronologiques (date, type, quantité, motif, utilisateur);Stock;affichage;moyenne;VÉRIFIÉ;ligne « 29/10/2026 11:30 Ajustement −1 Kg 99 Kg QA-casse constatée Admin Demo »
+R-145;§6.5;Saisie manuelle, motif obligatoire;Stock;fonctionnel;haute;VÉRIFIÉ;"aucun envoi sans motif ; stock −1 avec motif (modules.spec)"
+R-146;§6.5;Inventaire : création, saisie mobile, écarts;Stock;fonctionnel;haute;NON TESTÉ;non rejoué en réel (E2E simulé tests/e2e/inventaire.spec.ts)
+R-147;§6.5;Inventaire validé par l'administrateur seulement;Stock;sécu;haute;PARTIEL;"permissions.ts inventory.validate = ADMIN ; non rejoué en réel avec le magasinier"
+R-148;§6.5;Alertes stock depuis dashboard et cloche + « Créer une demande de prix »;Stock;fonctionnel;moyenne;PARTIEL;"alerte « 13 produits sous le seuil » et « Commander » au dashboard ; cloche (compteur) ; bouton DP non rejoué"
+R-149;§6.5;Alerte produits dormants + « Préparez des promos »;Stock;fonctionnel;basse;NON TESTABLE;"aucun produit dormant dans l'entreprise de test ; bouton désactivé par décision"
+R-150;§6.6;Fournisseurs : liste, fiche, historique;Achats;fonctionnel;moyenne;VÉRIFIÉ;crawl (liste, fiche QA-Fournisseur Alpha)
+R-151;§6.6;Demande de prix : produits, plusieurs fournisseurs, date limite, PDF/WhatsApp;Achats;fonctionnel;moyenne;PARTIEL;"DP-0009 créée par l'API et affichée ; création écran et partage non rejoués"
+R-152;§6.6;Saisie des réponses;Achats;fonctionnel;moyenne;PARTIEL;offres saisies par l'API, affichées au comparatif
+R-153;§6.6;Comparatif « Meilleur prix » + « Commander chez ce fournisseur »;Achats;fonctionnel;haute;VÉRIFIÉ;« Meilleur prix » affiché
+R-154;§6.6;BC : statuts et édition;Achats;fonctionnel;moyenne;VÉRIFIÉ;BC-0011 brouillon → envoyé → partiellement reçu
+R-155;§6.6;Réception partielle, écarts, entrée en stock;Achats;fonctionnel;haute;VÉRIFIÉ;"réception partielle : QA-P02 5 → 25, QA-P04 97 → 107, BC « Partiellement reçu », écarts « Manque 30 / Manque 20 » ; surplus refusé seulement après confirmation (QA-030)"
+R-156;§6.6;Historique des prix (tableau, graphique, dernier, plus bas);Achats;fonctionnel;basse;NON TESTÉ;non rejoué
+R-157;§6.7;Vue d'ensemble : total, retard, ancienneté 0–30/31–60/61–90/90+;Recouvrement;calcul;haute;VÉRIFIÉ;"À encaisser : tranches « 1 à 30 / 31 à 60 / 61 à 90 / Plus de 90 » + « Pas encore dû » ; factures de bornes F-0017…F-0023"
+R-158;§6.7;Liste des factures impayées (colonnes, filtres);Recouvrement;fonctionnel;moyenne;PARTIEL;"liste « À relancer » affichée ; filtres non rejoués"
+R-159;§6.7;Relance pré-remplie (modèle), copie ou WhatsApp, enregistrée dans l'historique;Recouvrement;fonctionnel;haute;VÉRIFIÉ;message prérempli (modèle selon le retard), « Copier » → presse-papiers + POST /reminders, visible dans l’historique du client
+R-160;§6.7;"Promesse ; promesses dépassées dans les alertes";Recouvrement;fonctionnel;moyenne;PARTIEL;"4 promesses non tenues au dashboard et dans À encaisser ; création non rejouée"
+R-161;§6.7;Historique des actions par client;Recouvrement;fonctionnel;moyenne;PARTIEL;onglet Historique (modules.spec)
+R-162;§6.7;Aucune relance automatique;Recouvrement;fonctionnel;basse;VÉRIFIÉ;aucun déclencheur automatique dans le code ni d'envoi observé
+R-163;§6.8;Sélecteur de période (6 choix);Dashboard;fonctionnel;moyenne;VÉRIFIÉ;6 boutons (Aujourd'hui… Personnalisée)
+R-164;§6.8;Période personnalisée invalide;Dashboard;fonctionnel;basse;PARTIEL;fin avant début non appliquée, mais message générique « Choisissez les deux dates » (QA-033)
+R-165;§6.8;Cartes : CA, marge (admin), créances et retard, stock, achats, commandes, alertes;Dashboard;affichage;haute;VÉRIFIÉ;phase4/dashboard-admin-1440.png
+R-166;§6.8;CA mensuel 12 mois comparé à l'année précédente;Dashboard;affichage;moyenne;PARTIEL;"12 mois affichés ; comparaison N-1 sans données dans l'entreprise de test"
+R-167;§6.8;Top 5 clients et produits;Dashboard;affichage;moyenne;VÉRIFIÉ;capture dashboard
+R-168;§6.8;Bloc Alertes (4 types) cliquable;Dashboard;fonctionnel;moyenne;VÉRIFIÉ;modules.spec : les 4 alertes mènent à une liste filtrée
+R-169;§6.8;Chaque indicateur cliquable vers la liste;Dashboard;fonctionnel;moyenne;VÉRIFIÉ;8 liens (factures du mois, stock à commander, BC, commandes confirmées, devis…)
+R-170;§6.8;"Commercial : ses chiffres ; magasinier : aucun accès";Dashboard;sécu;haute;VÉRIFIÉ;R-002, R-003
+R-171;§7;Tableau : tri, pagination, recherche, filtres, CSV, cartes mobiles;Composants;fonctionnel;haute;VÉRIFIÉ;"13 listes DataTable (static-review) ; captures mobiles"
+R-172;§7;Tableau : sélection de colonnes;Composants;fonctionnel;moyenne;NON LIVRÉ;QA-004
+R-173;§7;Champ montant (milliers, sans décimale, négatif interdit);Composants;fonctionnel;haute;VÉRIFIÉ;"« 999999999 » → « 999 999 999 » ; « -50abc » → « 50 » ; collage avec « Ar » refusé sans message (QA-010)"
+R-174;§7;Sélecteur avec recherche + création rapide;Composants;fonctionnel;moyenne;PARTIEL;"client et produit OK ; fournisseur du BC sans recherche (QA-011)"
+R-175;§7;Badge de statut libellé + couleur, liste centralisée;Composants;affichage;moyenne;VÉRIFIÉ;status-map.ts (une seule table)
+R-176;§7;Toasts et cloche des alertes;Composants;fonctionnel;moyenne;PARTIEL;"cloche avec compteur (5 pour l'admin) ; toasts non mesurés"
+R-177;§7;Confirmation (motif obligatoire pour annulation);Composants;fonctionnel;haute;VÉRIFIÉ;ConfirmDialog (static-review contrôle 11)
+R-178;§7;Aperçu PDF du backend, téléchargement, partage;Composants;fonctionnel;moyenne;NON TESTÉ;aperçu PDF non ouvert en réel pendant cette recette
+R-179;§7;Recherche globale (clients, produits, fournisseurs, numéros);Composants;fonctionnel;moyenne;VÉRIFIÉ;modules.spec : Ctrl K, « F-0026 », Entrée ouvre la facture
+R-180;§7;Journal d'activité (auteur et date);Composants;affichage;moyenne;VÉRIFIÉ;« Commande créée depuis le devis D-0021 · 29/10/2026 11:12 · par Admin Demo »
+R-181;§8;Jeton en cookie httpOnly, rien en localStorage/sessionStorage;Sécurité;sécu;haute;VÉRIFIÉ;R-075
+R-182;§8;Masquage des menus, colonnes, boutons selon le rôle;Sécurité;sécu;haute;VÉRIFIÉ;nav.spec, roles-data.spec, crawl
+R-183;§8;Protection contre la double soumission;Sécurité;sécu;haute;VÉRIFIÉ;"double clic devis → 1 POST ; double clic paiement → 1 POST"
+R-184;§8;Échappement des contenus saisis;Sécurité;sécu;haute;VÉRIFIÉ;"phase7/xss-*.png (0 exécution) ; CSV `'=1+1`"
+R-185;§8;Déconnexion automatique et déconnexion de toutes les sessions;Sécurité;sécu;haute;VÉRIFIÉ;déconnexion à 30 min, « tous les appareils » et inactivité partagée entre onglets (corrigé le 30/10, QA-009)
+R-186;§9;Tests unitaires formatage et calculs d'aperçu;Qualité;qualité;haute;VÉRIFIÉ;"586 tests OK ; static-review contrôle 15"
+R-187;§9;E2E Playwright des 5 parcours critiques;Qualité;qualité;haute;PARTIEL;"présents sur API simulée (QA-016) ; parcours vente rejoué en réel par cette recette"
+R-188;§9.1;Sans erreur de lint ni de typage;Qualité;qualité;haute;VÉRIFIÉ;phase2/lint.log, typecheck.log (Prettier : QA-020)
+R-189;§9.1;Branché sur l'API réelle;Qualité;fonctionnel;haute;VÉRIFIÉ;crawl : 48 écrans sur l'API réelle
+R-190;§10;Code complet sur GitHub, branche main;Livrables;qualité;haute;NON LIVRÉ;QA-017
+R-191;§10;Déployé en recette et production;Livrables;qualité;haute;NON LIVRÉ;hébergement prévu après les tests terrain
+R-192;§10;README et documentation des composants;Livrables;qualité;moyenne;PARTIEL;"README (QA-018) ; docs/design-system.md"
+R-193;§10;Rapport Lighthouse et rapport E2E;Livrables;qualité;moyenne;VÉRIFIÉ;"qa/evidence/lighthouse ; qa/evidence/e2e-results.json ; ce rapport"
+R-194;Marque;Nom Carais partout (pas MadaBusiness / Aure);Marque;affichage;moyenne;VÉRIFIÉ;"static-review contrôle 5 ; manifeste « Carais »"

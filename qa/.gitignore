@@ -1,0 +1,6 @@
+# Sessions des comptes de test (cookies) : jamais dans le dépôt
+.auth/
+# Résultats bruts de Playwright
+test-results/
+playwright-report/
+.build/

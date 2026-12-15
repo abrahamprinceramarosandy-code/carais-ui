@@ -1,0 +1,122 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/dm-sans';
+
+/*
+ * Couleurs dérivées du logo (src/assets/brand/). La palette Tailwind par défaut est supprimée.
+ * Règles d'usage : docs/design-system.md
+ */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --font-sans: 'DM Sans Variable', system-ui, sans-serif;
+
+  /* Marque */
+  --color-ink: #0d2e43; /* Bleu du logo : structure, barre latérale, titres */
+  --color-ink-deep: #0d2031; /* Bleu profond du logo : fonds foncés pleins */
+  --color-ink-soft: #17415c; /* Item actif sur fond bleu */
+  --color-ink-muted: #b7c4ce; /* Texte sur fond bleu (7,6:1) */
+  --color-brand: #b84a2e; /* Orange du logo assombri : action principale uniquement (blanc dessus 5,2:1) */
+  --color-brand-dark: #9a3c24; /* Survol / appui */
+  --color-brand-tint: #fbeee9; /* Fond léger orange */
+  --color-brand-logo: #d55b3c; /* Orange exact du logo : décoratif, jamais pour du texte */
+  --color-sand: #f1a639; /* Or du logo : détails sur fond bleu */
+  --color-sand-light: #f6c877; /* Libellé actif sur fond bleu */
+
+  /* Neutres */
+  --color-canvas: #f4f6f8;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f8fafb;
+  --color-text: #15293a;
+  --color-text-secondary: #4e5d6c;
+  --color-text-tertiary: #5e6b78;
+  --color-text-disabled: #98a3ae;
+  --color-border: #e1e6eb;
+  --color-border-strong: #c5ced6;
+  --color-border-subtle: #edf0f3;
+  --color-border-alt: #d3dae1;
+
+  /* Statuts (fond / texte / point) */
+  --color-success-bg: #e3f1e8;
+  --color-success-fg: #1f6b40;
+  --color-success: #2e7d4f;
+  --color-info-bg: #e6eef4;
+  --color-info-fg: #0d2e43;
+  --color-info: #2b5b7a;
+  --color-warning-bg: #fbefd9;
+  --color-warning-fg: #7a4e0e;
+  --color-warning: #b7791f;
+  --color-danger-bg: #fbe4e1;
+  --color-danger-fg: #9b1c12;
+  --color-danger: #b42318;
+  --color-neutral-bg: #edf0f3;
+  --color-neutral-fg: #4e5d6c;
+  --color-neutral: #5e6b78;
+
+  /* Rayons */
+  --radius-control: 8px; /* boutons, champs */
+  --radius-card: 12px; /* cartes */
+  --radius-item: 6px; /* items de menu */
+  --radius-pill: 6px; /* badges */
+
+  /* Typographie */
+  --text-title: 1.75rem; /* 28 px : titre d'écran */
+  --text-title--line-height: 1.2;
+  --text-md: 0.9375rem; /* 15 px : boutons, texte courant dense */
+  --text-md--line-height: 1.4;
+
+  /* Ombres */
+  --shadow-card: 0 1px 2px rgb(13 46 67 / 0.06);
+  --shadow-overlay: 0 8px 24px rgb(13 46 67 / 0.14);
+
+  /* Points de rupture */
+  --breakpoint-md: 768px;
+  --breakpoint-xl: 1200px;
+}
+
+/* Marges des zones système (encoche, barre de geste) pour la barre basse mobile */
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Bouton « + » mobile : au-dessus de la barre basse (h-16) et de la barre de geste */
+@utility bottom-above-nav {
+  bottom: calc(5rem + env(safe-area-inset-bottom));
+}
+
+/* Défilement horizontal sans barre visible (onglets sur mobile) : le glissement au doigt reste possible */
+@utility scrollbar-hidden {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-canvas font-sans text-text antialiased;
+    min-width: 360px;
+  }
+
+  /* Colonne pleine hauteur : les bandeaux s'empilent sans créer de défilement */
+  #root {
+    @apply flex min-h-dvh flex-col;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ink;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
